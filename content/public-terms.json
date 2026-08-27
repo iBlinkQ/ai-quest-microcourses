@@ -1,0 +1,4366 @@
+[
+  {
+    "id": "accountability",
+    "term": "accountability",
+    "termZh": "责任追究",
+    "partOfSpeech": "noun",
+    "phonetic": "/əˈkaʊntəˌbɪlɪti/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The duty to explain decisions and take responsibility for their results.",
+    "chinese": "accountability 要求清楚谁决定模型任务、谁审核输出、出错后谁处理。把决定交给 AI 不能消除人的责任。",
+    "example": "Human accountability is required when medical AI is used.",
+    "exampleZh": "使用医疗 AI 时必须有人承担责任。"
+  },
+  {
+    "id": "accuracy",
+    "term": "accuracy",
+    "termZh": "准确率",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈækjɚəsi/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ],
+    "simpleEnglish": "How often results are correct when compared with known answers.",
+    "chinese": "准确率表示模型结果与已知答案有多一致。高准确率很重要，但不能单独证明模型对所有地区、人群和新情况都可靠。",
+    "example": "The team checks accuracy before using the model.",
+    "exampleZh": "团队在使用模型前检查它的准确率。"
+  },
+  {
+    "id": "accuracy-score",
+    "term": "accuracy score",
+    "termZh": "准确率得分",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈækjɚəsi skɔr/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A number that summarizes how many test results were correct.",
+    "chinese": "准确率得分把测试中正确结果所占的比例概括成一个数字。Market Marshes 的 90% 说明仍有错误，并不是未来每次预测都正确的承诺。",
+    "example": "An accuracy score of 90% still includes some mistakes.",
+    "exampleZh": "90% 的准确率得分仍然包含一些错误。"
+  },
+  {
+    "id": "actual-outcome",
+    "term": "actual outcome",
+    "termZh": "实际结果",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈækʃəl ˈaʊtˌkʌm/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "What really happened, rather than what was predicted.",
+    "chinese": "实际结果是后来真实发生并被记录的情况。评估洪水模型时，要把 prediction 与 actual outcome 对照，才能知道预测是否正确。",
+    "example": "The actual outcome was milder than the prediction.",
+    "exampleZh": "实际结果比预测的程度更轻。"
+  },
+  {
+    "id": "address",
+    "term": "address",
+    "termZh": "住址",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈædrɛs/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Information that tells where a person lives or where a place can be found.",
+    "chinese": "address 在志愿者资料中指住址，可能直接帮助别人找到某个人，因此属于个人信息。用于训练前应按关卡要求遮盖。",
+    "example": "Redact the volunteer's address before sharing the record.",
+    "exampleZh": "分享记录前遮盖志愿者的住址。"
+  },
+  {
+    "id": "ai-model",
+    "term": "AI model",
+    "termZh": "AI 模型",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌeɪˈaɪ ˈmɑdəl/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-ABOUT",
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A computer system trained to find patterns in data and produce results.",
+    "chinese": "AI 模型是从数据中寻找规律并给出结果的计算机系统。两关中的模型任务不同：一个预测洪水，另一个分析视网膜图像；任务、数据和使用结果的责任仍由人决定。",
+    "example": "The AI model learns from earlier examples.",
+    "exampleZh": "AI 模型从以前的例子中学习。"
+  },
+  {
+    "id": "aim",
+    "term": "aim",
+    "termZh": "瞄准",
+    "partOfSpeech": "verb",
+    "phonetic": "/eɪm/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To point a device or control toward a target.",
+    "chinese": "aim 是把扫描设备或光标对准关卡目标。先准确瞄准再操作，才能收集到对应物件或清晰图像。",
+    "example": "Aim the scanner at the rain gauge.",
+    "exampleZh": "把扫描仪瞄准量雨器。"
+  },
+  {
+    "id": "alert",
+    "term": "alert",
+    "termZh": "警报",
+    "partOfSpeech": "noun",
+    "phonetic": "/əˈlɝt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "A message that warns people about a possible danger.",
+    "chinese": "警报把洪水预报转成容易注意到的信息，让政府、救援队和居民有时间准备。警报内容要与风险等级一致。",
+    "example": "The flood alert gives residents time to move.",
+    "exampleZh": "洪水警报让居民有时间转移。"
+  },
+  {
+    "id": "align",
+    "term": "align",
+    "termZh": "对准",
+    "partOfSpeech": "verb",
+    "phonetic": "/əˈlaɪn/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To place things in the correct position or line with each other.",
+    "chinese": "align 表示把相机与眼睛调整到正确位置。它不只是看见眼睛，还要让设备角度和中心合适，才能得到可用的扫描图像。",
+    "example": "Align the camera before starting the eye scan.",
+    "exampleZh": "开始眼睛扫描前先对准相机。"
+  },
+  {
+    "id": "approve",
+    "term": "approve",
+    "termZh": "批准",
+    "partOfSpeech": "verb",
+    "phonetic": "/əˈpruv/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To accept something because it meets the required rules.",
+    "chinese": "approve 是确认一条记录已经按要求处理，可以进入下一步。Dusky Dunes 中必须先遮盖个人信息，不能把“资料有用”当成批准公开的理由。",
+    "example": "Approve the record after its private details are hidden.",
+    "exampleZh": "遮盖私人信息后批准这条记录。"
+  },
+  {
+    "id": "artificial-intelligence",
+    "term": "artificial intelligence",
+    "termZh": "人工智能",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌɑrtəˈfɪʃəl ˌɪnˈtɛlədʒəns/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-ABOUT",
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Computer technology designed to perform tasks that usually require pattern finding or decision support.",
+    "chinese": "人工智能是让计算机处理数据、寻找规律并给出结果的一类技术。两关强调 AI 是人设计和使用的工具，不会自动承担人的责任。",
+    "example": "Artificial intelligence can support flood forecasting.",
+    "exampleZh": "人工智能可以支持洪水预报。"
+  },
+  {
+    "id": "balanced-dataset",
+    "term": "balanced dataset",
+    "termZh": "均衡数据集",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈbælənst ˈdeɪtəˌsɛt/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A dataset with suitable coverage across the groups or conditions important to a task.",
+    "chinese": "均衡数据集不是每类数量机械相等，而是关键人群和环境都有足够、合适的样本，能支持公平测试和使用。",
+    "example": "The team builds a balanced dataset across regions.",
+    "exampleZh": "团队建立覆盖不同地区的均衡数据集。"
+  },
+  {
+    "id": "bias",
+    "term": "bias",
+    "termZh": "偏差",
+    "partOfSpeech": "noun",
+    "phonetic": "/baɪəs/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A systematic problem that makes results work better for some cases than others.",
+    "chinese": "偏差不是一次随机错误，而是结果持续对某些人、地区或条件更差。关卡要找出这种不均衡表现背后的数据问题。",
+    "example": "The team checks whether bias caused the uneven results.",
+    "exampleZh": "团队检查是否是偏差造成了不均衡的结果。"
+  },
+  {
+    "id": "blue-zone",
+    "term": "blue zone",
+    "termZh": "蓝区",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/blu zoʊn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An area on the Quest map where no flood is expected.",
+    "chinese": "蓝区表示预计不会发生洪水的区域。普通摊位和高脚摊位都可以放在这里，但颜色仍代表预测，不是永远安全的保证。",
+    "example": "Place a normal stall in the blue zone.",
+    "exampleZh": "把普通摊位放在蓝区。"
+  },
+  {
+    "id": "calculation",
+    "term": "calculation",
+    "termZh": "计算",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌkælkjəˈleɪʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A mathematical operation used to produce a number or result.",
+    "chinese": "calculation 是模型处理输入时进行的数学计算。复杂计算可以产生预测，但计算结果仍要与真实答案比较和解释。",
+    "example": "The model uses many calculations to produce a prediction.",
+    "exampleZh": "模型通过许多计算产生预测。"
+  },
+  {
+    "id": "camera",
+    "term": "camera",
+    "termZh": "相机",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈkæmrə/",
+    "level": "A1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A device used to take pictures or record images.",
+    "chinese": "camera 是拍摄眼睛图像的设备。相机必须与眼睛对准并清晰成像，模型才能获得可用的输入资料。",
+    "example": "Align the camera before taking the retinal image.",
+    "exampleZh": "拍摄视网膜图像前先对准相机。"
+  },
+  {
+    "id": "check",
+    "term": "check",
+    "termZh": "检查",
+    "partOfSpeech": "verb",
+    "phonetic": "/tʃɛk/",
+    "level": "A1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To look at something carefully to make sure it is correct or safe.",
+    "chinese": "check 是按任务要求检查资料、结果或位置是否正确。它不是随便看一眼，而是要依据当前规则找出问题。",
+    "example": "Check the value before keeping the data.",
+    "exampleZh": "保留数据前先检查这个数值。"
+  },
+  {
+    "id": "classify",
+    "term": "classify",
+    "termZh": "分类",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˈklæsəˌfaɪ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To place something into a category based on its features.",
+    "chinese": "classify 表示模型把眼睛图像归入某个结果类别。分类输出是筛查线索，不会自动等同于医生诊断。",
+    "example": "The model classifies the retinal image.",
+    "exampleZh": "模型对视网膜图像进行分类。"
+  },
+  {
+    "id": "click",
+    "term": "click",
+    "termZh": "点击",
+    "partOfSpeech": "verb",
+    "phonetic": "/klɪk/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To press and release a mouse button on an item on a screen.",
+    "chinese": "click 是用鼠标选择按钮或物件的操作。它描述输入动作，不表示系统已经替你判断这个选择是否正确。",
+    "example": "Click the data point that looks unusual.",
+    "exampleZh": "点击看起来异常的数据点。"
+  },
+  {
+    "id": "coastal-region",
+    "term": "coastal region",
+    "termZh": "沿海地区",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈkoʊstəl ˈridʒən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "An area of land near the sea.",
+    "chinese": "沿海地区是靠近海岸的区域。Dusky Dunes 用它和沙漠、湿地、雪地区域一起检查眼睛数据是否覆盖不同环境。",
+    "example": "The new dataset includes eyes from a coastal region.",
+    "exampleZh": "新数据集包含来自沿海地区的眼睛图像。"
+  },
+  {
+    "id": "collect",
+    "term": "collect",
+    "termZh": "收集",
+    "partOfSpeech": "verb",
+    "phonetic": "/kəˈlɛkt/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To bring things or information together for a purpose.",
+    "chinese": "collect 在关卡中表示取得指定物件或资料。收集之前要知道任务需要什么，避免把无关或未经检查的数据混进去。",
+    "example": "Collect the four kinds of data needed for the flood model.",
+    "exampleZh": "收集洪水模型需要的四类数据。"
+  },
+  {
+    "id": "collect-data",
+    "term": "collect data",
+    "termZh": "收集数据",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/kəˈlɛkt ˈdeɪtə/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "gather data"
+    ],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To gather information that can be used for a task or study.",
+    "chinese": "收集数据是为一个明确任务取得资料。两关都要求先判断需要什么数据，不能只追求数量而忽略相关性、隐私或代表性。",
+    "example": "Collect data that matches the model's task.",
+    "exampleZh": "收集与模型任务相符的数据。"
+  },
+  {
+    "id": "combination",
+    "term": "combination",
+    "termZh": "组合",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌkɑmbəˈneɪʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Two or more things considered or used together.",
+    "chinese": "组合表示模型同时查看多种输入条件。洪水通常不能只靠一个数值判断，降雨、河流和土壤资料要一起分析。",
+    "example": "The model learns from a combination of weather data.",
+    "exampleZh": "模型从多种天气数据的组合中学习。"
+  },
+  {
+    "id": "community",
+    "term": "community",
+    "termZh": "社区",
+    "partOfSpeech": "noun",
+    "phonetic": "/kəmˈjunɪti/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "People who live in the same area or share a local place.",
+    "chinese": "community 是模型最终服务和影响的人群。洪水预警要帮助社区准备，眼病筛查也要在不同社区测试是否可靠。",
+    "example": "The team tests the model in another community.",
+    "exampleZh": "团队在另一个社区测试模型。"
+  },
+  {
+    "id": "compare",
+    "term": "compare",
+    "termZh": "比较",
+    "partOfSpeech": "verb",
+    "phonetic": "/kəmˈpɛr/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To examine two or more things to see how they are similar or different.",
+    "chinese": "compare 是把两个或多个结果放在一起查看相同点和差异。洪水关比较预测与实际结果，眼睛关比较医生的判断。",
+    "example": "Compare the prediction with the known answer.",
+    "exampleZh": "把预测与已知答案进行比较。"
+  },
+  {
+    "id": "complete",
+    "term": "complete",
+    "termZh": "完成",
+    "partOfSpeech": "verb",
+    "phonetic": "/kəmˈplit/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To finish every required part of a task.",
+    "chinese": "complete 表示所有必需步骤都已做完，不只是页面能继续。关卡中的数据选择、检查、训练和行动都要符合当前要求。",
+    "example": "Complete the data check before training begins.",
+    "exampleZh": "训练开始前完成数据检查。"
+  },
+  {
+    "id": "condition",
+    "term": "condition",
+    "termZh": "条件",
+    "partOfSpeech": "noun",
+    "phonetic": "/kənˈdɪʃən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A fact or situation that affects what happens.",
+    "chinese": "condition 是可能影响结果的情况，例如强降雨、潮湿土壤或真实诊所环境。模型要在相关条件下训练和测试。",
+    "example": "Wet soil is one condition linked to flood risk.",
+    "exampleZh": "潮湿土壤是与洪水风险有关的一种条件。"
+  },
+  {
+    "id": "confidential-information",
+    "term": "confidential information",
+    "termZh": "保密信息",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌkɑnfəˈdɛnʃəl ˌɪnˌfɔrˈmeɪʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Information that must be kept secret or shared only with authorized people.",
+    "chinese": "保密信息只能让获准的人查看，不能随意公开。它比普通的私人内容更强调保管和使用责任，训练模型也不能取消这些责任。",
+    "example": "Remove confidential information from the training file.",
+    "exampleZh": "从训练文件中移除保密信息。"
+  },
+  {
+    "id": "confirm",
+    "term": "confirm",
+    "termZh": "确认",
+    "partOfSpeech": "verb",
+    "phonetic": "/kənˈfɝm/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "confirmation"
+    ],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To state or show that something is correct or ready.",
+    "chinese": "confirm 是在检查后确认选择或结果可以提交。它应当建立在证据和规则上，而不是为了快速进入下一步随手确认。",
+    "example": "Confirm the selection after checking every data source.",
+    "exampleZh": "检查每个数据来源后确认选择。"
+  },
+  {
+    "id": "consensus",
+    "term": "consensus",
+    "termZh": "共识",
+    "partOfSpeech": "noun",
+    "phonetic": "/kənˈsɛnsəs/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "General agreement reached by a group after discussion.",
+    "chinese": "共识是多人讨论理由后形成的共同判断。它不同于只数票数，重点还包括理解分歧并统一标注标准。",
+    "example": "The doctors discuss the case until they reach consensus.",
+    "exampleZh": "医生们讨论病例直到形成共识。"
+  },
+  {
+    "id": "consent",
+    "term": "consent",
+    "termZh": "同意",
+    "partOfSpeech": "noun",
+    "phonetic": "/kənˈsɛnt/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Permission freely given after a person understands what will happen.",
+    "chinese": "consent 表示当事人在了解资料用途后自愿同意。参加项目不代表同意所有未来用途，数据使用必须符合约定范围。",
+    "example": "The team checks consent before using the eye images.",
+    "exampleZh": "团队在使用眼睛图像前检查同意情况。"
+  },
+  {
+    "id": "continue",
+    "term": "continue",
+    "termZh": "继续",
+    "partOfSpeech": "verb",
+    "phonetic": "/kənˈtɪnju/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To keep going to the next part of an activity.",
+    "chinese": "continue 是完成当前要求后继续关卡。按钮可点击不代表资料一定正确，仍要先确认本阶段的检查或选择已经完成。",
+    "example": "Continue after every required item is checked.",
+    "exampleZh": "检查完所有必需项目后继续。"
+  },
+  {
+    "id": "correct-prediction",
+    "term": "correct prediction",
+    "termZh": "正确预测",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/kɚˈɛkt priˈdɪkʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A prediction that matches the known or actual outcome.",
+    "chinese": "正确预测是模型结果与后来实际发生的情况一致。一次正确不代表模型整体可靠，仍要统计许多测试例子。",
+    "example": "The flood warning came from a correct prediction.",
+    "exampleZh": "这次洪水警报来自一个正确预测。"
+  },
+  {
+    "id": "correct-result",
+    "term": "correct result",
+    "termZh": "正确结果",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/kɚˈɛkt riˈzʌlt/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A result that matches the trusted answer used for checking.",
+    "chinese": "正确结果表示模型输出与可靠参考答案一致。参考答案本身也要经过合格人员审核，尤其是医学图像标签。",
+    "example": "The model produced a correct result for this image.",
+    "exampleZh": "模型为这张图像给出了正确结果。"
+  },
+  {
+    "id": "coverage",
+    "term": "coverage",
+    "termZh": "覆盖范围",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈkʌvrɪdʒ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "How much of the needed people, places, or conditions is included.",
+    "chinese": "覆盖范围用来检查数据是否包含模型未来会遇到的重要地区、环境和 UV 等级。数量多但只来自一种情况，覆盖仍然不足。",
+    "example": "Check the dataset's coverage across regions.",
+    "exampleZh": "检查数据集对不同地区的覆盖范围。"
+  },
+  {
+    "id": "damage",
+    "term": "damage",
+    "termZh": "损害",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈdæmɪdʒ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Physical harm that makes something less safe or useful.",
+    "chinese": "damage 是洪水可能对摊位、道路和社区造成的实际损害。预测严重程度是为了帮助人减少这种影响。",
+    "example": "A severe flood can cause major damage.",
+    "exampleZh": "严重洪水可能造成重大损害。"
+  },
+  {
+    "id": "data",
+    "term": "data",
+    "termZh": "数据",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈdeɪtə/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Recorded facts, measurements, images, or other information used for a purpose.",
+    "chinese": "数据可以是数字、文字、图像或标签。Market Marshes 强调数据不是越多越好，还要检查它是否与洪水任务相关、数值合理并适合用于训练。",
+    "example": "The model needs data that matches its task.",
+    "exampleZh": "模型需要与任务相符的数据。"
+  },
+  {
+    "id": "data-cleaning",
+    "term": "data cleaning",
+    "termZh": "数据清洗",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə ˈklinɪŋ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "clean data"
+    ],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Finding and fixing or removing problems in data.",
+    "chinese": "数据清洗是找出缺失、明显错误或格式不一致的数据，再决定修正还是移除。关卡中的空白降雨量、8023 年和 5011°C 都必须在训练前检查。",
+    "example": "Data cleaning stops obvious errors from confusing the model.",
+    "exampleZh": "数据清洗能防止明显错误干扰模型。"
+  },
+  {
+    "id": "data-gap",
+    "term": "data gap",
+    "termZh": "数据缺口",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə ɡæp/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "An important group or condition missing from a dataset.",
+    "chinese": "数据缺口表示某类真实用户或环境没有得到足够覆盖。眼睛模型在部分社区表现差时，要检查训练数据缺了什么。",
+    "example": "The field test revealed a data gap in one region.",
+    "exampleZh": "实地测试发现一个地区存在数据缺口。"
+  },
+  {
+    "id": "data-label",
+    "term": "data label",
+    "termZh": "数据标签",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə ˈleɪbəl/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A trusted answer attached to a data example for training or evaluation.",
+    "chinese": "数据标签是附在一条样本旁的已知结论。眼睛关让多位医生分别判断图像，再处理分歧，避免把一个可能出错的判断直接当成答案。",
+    "example": "Three doctors review the image before creating its data label.",
+    "exampleZh": "三位医生审核图像后再建立数据标签。"
+  },
+  {
+    "id": "data-point",
+    "term": "data point",
+    "termZh": "数据点",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə pɔɪnt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "One individual measurement or item in a dataset.",
+    "chinese": "数据点是数据集中的一条具体测量或记录。发现异常数据点时要检查来源和单位，不能仅凭一个数字判断整个数据集。",
+    "example": "One data point contains an impossible temperature.",
+    "exampleZh": "一个数据点包含不可能的温度。"
+  },
+  {
+    "id": "data-privacy",
+    "term": "data privacy",
+    "termZh": "数据隐私",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə ˈpraɪvəsi/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Rules and practices that protect how personal data is collected, used, and shared.",
+    "chinese": "数据隐私关注个人资料从收集到分享的整个过程。遮盖姓名只是其中一步，还要控制访问和使用目的。",
+    "example": "Data privacy matters during model training.",
+    "exampleZh": "模型训练期间也必须重视数据隐私。"
+  },
+  {
+    "id": "data-quality",
+    "term": "data quality",
+    "termZh": "数据质量",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə kˈwɑləti/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "How accurate, complete, suitable, and usable data is for a task.",
+    "chinese": "数据质量包括数值是否合理、资料是否缺失、来源是否可靠以及内容是否适合任务。清洗只能解决其中一部分。",
+    "example": "Poor data quality can weaken a flood forecast.",
+    "exampleZh": "较差的数据质量会削弱洪水预报。"
+  },
+  {
+    "id": "data-record",
+    "term": "data record",
+    "termZh": "数据记录",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə ˈrɛkɚd/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "One stored set of information about a person, event, or item.",
+    "chinese": "一条数据记录可能包含多个字段，例如志愿者姓名、照片和扫描图像。使用前要逐字段审核，而不是只看标题。",
+    "example": "Review each data record for personal information.",
+    "exampleZh": "审核每条数据记录中的个人信息。"
+  },
+  {
+    "id": "data-selection",
+    "term": "data selection",
+    "termZh": "数据选择",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə səˈlɛkʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The process of choosing which data is suitable for a task.",
+    "chinese": "数据选择要依据模型目标保留相关资料并排除干扰项。选得多不一定更好，错误输入会让后续训练偏离任务。",
+    "example": "Data selection comes before model training.",
+    "exampleZh": "数据选择发生在模型训练之前。"
+  },
+  {
+    "id": "data-source",
+    "term": "data source",
+    "termZh": "数据来源",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtə sɔrs/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The place, device, or record from which data comes.",
+    "chinese": "数据来源说明资料由谁、什么设备或哪项记录产生。了解来源有助于判断质量、偏差和使用权限。",
+    "example": "Check the data source before trusting the value.",
+    "exampleZh": "信任这个数值前先检查数据来源。"
+  },
+  {
+    "id": "dataset",
+    "term": "dataset",
+    "termZh": "数据集",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈdeɪtəˌsɛt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An organized collection of related data.",
+    "chinese": "数据集把许多同类记录组织在一起供训练、测试或分析。评价它不能只看条数，还要检查质量、来源、隐私和代表性。",
+    "example": "The team adds more regions to the dataset.",
+    "exampleZh": "团队把更多地区的数据加入数据集。"
+  },
+  {
+    "id": "dataset-bias",
+    "term": "dataset bias",
+    "termZh": "数据集偏差",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈdeɪtəˌsɛt baɪəs/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A problem caused when a dataset represents some people or conditions better than others.",
+    "chinese": "数据集偏差表示数据对某些人、地区或环境覆盖得好，对另一些覆盖不足。眼睛模型第一次实地测试表现不一致，是因为训练数据没有充分代表不同 habitat 和 UV rating；随机出错不一定都是数据集偏差。",
+    "example": "More representative images can reduce dataset bias.",
+    "exampleZh": "更有代表性的图像可以减少数据集偏差。"
+  },
+  {
+    "id": "decision",
+    "term": "decision",
+    "termZh": "决定",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈsɪʒən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A choice made after considering information and possible actions.",
+    "chinese": "决定是人根据证据、风险和目标选择下一步。模型输出可以提供信息，但不会自动承担决定造成的后果。",
+    "example": "The forecast supports the community's decision.",
+    "exampleZh": "预报为社区的决定提供支持。"
+  },
+  {
+    "id": "decision-making",
+    "term": "decision-making",
+    "termZh": "决策过程",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈsɪʒən ˈmeɪkɪŋ/",
+    "level": "B2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The process of comparing information and choosing what to do.",
+    "chinese": "决策过程包括理解模型输出、检查限制、比较风险并选择行动。它比单次点击或接受预测更完整。",
+    "example": "Human judgment guides decision-making after the forecast.",
+    "exampleZh": "预报之后，人的判断指导决策过程。"
+  },
+  {
+    "id": "deny",
+    "term": "deny",
+    "termZh": "拒绝",
+    "partOfSpeech": "verb",
+    "phonetic": "/dɪˈnaɪ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To refuse permission because a request or record does not meet the rules.",
+    "chinese": "deny 表示记录未满足隐私或使用要求，因此不能批准。它不是删除志愿者本人，而是阻止不合规资料进入后续流程。",
+    "example": "Deny the record if private details are still visible.",
+    "exampleZh": "如果私人信息仍然可见，就拒绝这条记录。"
+  },
+  {
+    "id": "deselect",
+    "term": "deselect",
+    "termZh": "取消选择",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˌdisəˈlɛkt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To remove an item from the current selection.",
+    "chinese": "deselect 是取消已经选中的项目。发现某项数据与洪水无关时，可以取消选择，再换成真正相关的输入数据。",
+    "example": "Deselect sorbet sales before training the flood model.",
+    "exampleZh": "训练洪水模型前取消选择冰沙销量。"
+  },
+  {
+    "id": "desert",
+    "term": "desert",
+    "termZh": "沙漠",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈdɛzɚt/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A very dry region with little rain and limited plant life.",
+    "chinese": "沙漠是降雨很少的干燥地区。Dusky Dunes 把它作为一种 habitat，用来检查训练数据是否覆盖不同环境，而不是说明沙漠本身会导致眼病。",
+    "example": "The dataset includes volunteers from a desert region.",
+    "exampleZh": "数据集包含来自沙漠地区的志愿者。"
+  },
+  {
+    "id": "detection",
+    "term": "detection",
+    "termZh": "检测",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈtɛkʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "The act of finding a sign, object, or problem that may be present.",
+    "chinese": "检测表示发现可能存在的病变迹象。它可以触发进一步检查，但不等于已经完成正式医学诊断。",
+    "example": "Early detection can lead to faster specialist review.",
+    "exampleZh": "早期检测可以更快进入专科复核。"
+  },
+  {
+    "id": "diabetes",
+    "term": "diabetes",
+    "termZh": "糖尿病",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌdaɪəˈbitiz/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "A long-term disease in which the body has trouble controlling sugar in the blood.",
+    "chinese": "糖尿病是身体调节血糖出现问题的慢性疾病。长期高血糖可能损伤视网膜，因此患者需要关注眼睛筛查。",
+    "example": "People with diabetes may need regular eye screening.",
+    "exampleZh": "糖尿病患者可能需要定期接受眼底筛查。"
+  },
+  {
+    "id": "diabetic-retinopathy",
+    "term": "diabetic retinopathy",
+    "termZh": "糖尿病视网膜病变",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌdaɪəˈbɛtɪk ˌrɛtənˈɑpəθi/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "An eye disease caused by diabetes that can damage the retina and lead to vision loss.",
+    "chinese": "糖尿病视网膜病变会损伤视网膜，严重时影响视力。关卡训练 AI 寻找可能的病变迹象，但筛查结果不是最终诊断，仍需医疗专业人员负责。",
+    "example": "Screening can find signs of diabetic retinopathy early.",
+    "exampleZh": "筛查可以较早发现糖尿病视网膜病变的迹象。"
+  },
+  {
+    "id": "diagnosis",
+    "term": "diagnosis",
+    "termZh": "诊断",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌdaɪəɡˈnoʊsəs/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "doctor diagnosis"
+    ],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A medical decision about what disease or condition a person has.",
+    "chinese": "诊断是医疗专业人员综合资料后作出的医学判断。AI 可以帮助筛查，但模型 prediction 不能自动变成 diagnosis。",
+    "example": "An AI prediction does not replace a doctor's diagnosis.",
+    "exampleZh": "AI 预测不能代替医生的诊断。"
+  },
+  {
+    "id": "disagreement",
+    "term": "disagreement",
+    "termZh": "意见分歧",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪsəˈɡrimənt/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A situation in which people give different opinions or answers.",
+    "chinese": "意见分歧表示多位医生对同一图像给出不同判断。分歧可能提示图像模糊、病例困难或标准不一致，需要讨论而不是隐藏。",
+    "example": "The doctors discuss the disagreement before confirming the label.",
+    "exampleZh": "医生们在确认标签前讨论意见分歧。"
+  },
+  {
+    "id": "discuss",
+    "term": "discuss",
+    "termZh": "讨论",
+    "partOfSpeech": "verb",
+    "phonetic": "/dɪˈskʌs/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To talk about something carefully in order to understand it or decide what to do.",
+    "chinese": "discuss 在医生意见不一致时表示比较理由并处理分歧。讨论不是简单投票，它能帮助团队发现困难图像和标注标准问题。",
+    "example": "Discuss the different labels before making a decision.",
+    "exampleZh": "作出决定前讨论不同的标签。"
+  },
+  {
+    "id": "disease",
+    "term": "disease",
+    "termZh": "疾病",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈziz/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A health problem that affects the body or mind.",
+    "chinese": "disease 是影响健康的病症。眼病筛查模型寻找可能的迹象，但确认某人患有疾病需要医疗诊断。",
+    "example": "The scan may show a sign of eye disease.",
+    "exampleZh": "扫描可能显示眼病迹象。"
+  },
+  {
+    "id": "distractor",
+    "term": "distractor",
+    "termZh": "干扰项",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈstræktɚ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An option designed to draw attention away from the correct or relevant choice.",
+    "chinese": "干扰项看起来像可以收集的数据，却对当前预测问题没有帮助。冰沙销量和镇上八卦用来测试玩家能否判断相关性。",
+    "example": "Sorbet sales are a distractor in the data task.",
+    "exampleZh": "冰沙销量是数据任务中的干扰项。"
+  },
+  {
+    "id": "diverse-data",
+    "term": "diverse data",
+    "termZh": "多样化数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/dɪˈvɝs ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Data containing many different kinds of people, places, or conditions.",
+    "chinese": "多样化数据来自不同地区、环境和条件，而不是大量重复同一种情况。它能帮助团队检查模型是否只对训练中常见的群体表现好。",
+    "example": "Diverse data can reveal problems that one region does not show.",
+    "exampleZh": "多样化数据能暴露单一地区没有显示的问题。"
+  },
+  {
+    "id": "diversity",
+    "term": "diversity",
+    "termZh": "多样性",
+    "partOfSpeech": "noun",
+    "phonetic": "/dɪˈvɝsɪti/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The presence of different kinds of people, places, or conditions.",
+    "chinese": "多样性表示数据包含不同地区、环境和条件。它不是为了让清单看起来丰富，而是帮助模型面对真实世界的差异。",
+    "example": "Data diversity matters during field testing.",
+    "exampleZh": "数据多样性在实地测试中很重要。"
+  },
+  {
+    "id": "doctor",
+    "term": "doctor",
+    "termZh": "医生",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈdɔktɚ/",
+    "level": "A1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A person trained and licensed to care for people's health.",
+    "chinese": "doctor 在本关负责检查眼睛图像、提供可靠标签并解释筛查结果。模型可以协助处理资料，但不能代替医生承担诊断责任。",
+    "example": "A doctor reviews the image before making a diagnosis.",
+    "exampleZh": "医生在作出诊断前审核图像。"
+  },
+  {
+    "id": "drag",
+    "term": "drag",
+    "termZh": "拖动",
+    "partOfSpeech": "verb",
+    "phonetic": "/dræɡ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To move an item on a screen while holding down a mouse button or touch.",
+    "chinese": "drag 是按住物件并移动的操作。洪水关要拖动滑块或摊位，放开之前要看清目标位置和地图风险。",
+    "example": "Drag the stall toward the blue zone.",
+    "exampleZh": "把摊位拖向蓝区。"
+  },
+  {
+    "id": "drop",
+    "term": "drop",
+    "termZh": "放下",
+    "partOfSpeech": "verb",
+    "phonetic": "/drɔp/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To release an item after dragging it to a new place.",
+    "chinese": "drop 是拖动物件后在目标位置松开。若位置不符合关卡规则，物件可能不会被接受，需要重新选择安全区域。",
+    "example": "Drop the tall stall in the yellow zone.",
+    "exampleZh": "把高脚摊位放在黄色区域。"
+  },
+  {
+    "id": "dusky-dunes",
+    "term": "dusky dunes",
+    "termZh": "Dusky Dunes 关卡",
+    "partOfSpeech": "proper noun",
+    "phonetic": "/ˈdʌski dunz/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The AI Quest about privacy, retinal screening, data diversity, and human review.",
+    "chinese": "Dusky Dunes 是以眼病筛查为背景的关卡，依次学习隐私处理、模型训练、实地测试、数据偏差、医生标注和重新训练。",
+    "example": "Dusky Dunes begins with a privacy task.",
+    "exampleZh": "Dusky Dunes 从隐私任务开始。"
+  },
+  {
+    "id": "early-detection",
+    "term": "early detection",
+    "termZh": "早期发现",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈɝli dɪˈtɛkʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "GOOGLE-DR-REALWORLD"
+    ],
+    "simpleEnglish": "Finding a possible disease or problem before it becomes more serious.",
+    "chinese": "早期发现可以让有风险的人更快进入进一步检查和治疗流程。筛查帮助发现线索，但不会单独完成诊断。",
+    "example": "Early detection can protect a person's vision.",
+    "exampleZh": "早期发现可以保护一个人的视力。"
+  },
+  {
+    "id": "early-warning",
+    "term": "early warning",
+    "termZh": "预警",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈɝli ˈwɔrnɪŋ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "A message given before a danger happens so people have time to prepare.",
+    "chinese": "预警的重点是提前。可靠的洪水预报让政府、救援队和居民在水到来之前采取行动。",
+    "example": "An early warning gives families time to reach safety.",
+    "exampleZh": "预警让家庭有时间转移到安全地点。"
+  },
+  {
+    "id": "elevation",
+    "term": "elevation",
+    "termZh": "海拔",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌɛləˈveɪʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The height of a place above sea level or nearby land.",
+    "chinese": "海拔能帮助判断水可能流向哪里以及哪些低地更容易被淹。关卡把它作为有一定相关性的环境数据。",
+    "example": "The map shows the elevation of the market area.",
+    "exampleZh": "地图显示市场地区的海拔。"
+  },
+  {
+    "id": "error",
+    "term": "error",
+    "termZh": "错误",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈɛrɚ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A problem that makes data, an action, or a result incorrect.",
+    "chinese": "error 可能来自输入、测量、标签或模型预测。发现错误后要追查位置和原因，而不是把所有异常都当成同一种问题。",
+    "example": "The impossible year may be a data error.",
+    "exampleZh": "这个不可能的年份可能是数据错误。"
+  },
+  {
+    "id": "evaluate",
+    "term": "evaluate",
+    "termZh": "评估",
+    "partOfSpeech": "verb",
+    "phonetic": "/iˈvæljuˌeɪt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "evaluation"
+    ],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To judge how well something works by using evidence.",
+    "chinese": "评估模型要用测试数据把预测与已知结果比较，而不是凭感觉说模型很好。真实使用时还要检查不同地点的表现和可能造成的影响。",
+    "example": "Evaluate the model with examples it did not train on.",
+    "exampleZh": "用模型训练时没见过的例子评估它。"
+  },
+  {
+    "id": "expected-outcome",
+    "term": "expected outcome",
+    "termZh": "预期结果",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ɪkˈspɛktɪd ˈaʊtˌkʌm/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The result that is predicted or thought likely before it happens.",
+    "chinese": "预期结果是根据模型或已有信息推测会发生的情况。评估时要把它与 actual outcome 区分并比较。",
+    "example": "The expected outcome was a mild flood.",
+    "exampleZh": "预期结果是轻度洪水。"
+  },
+  {
+    "id": "eye",
+    "term": "eye",
+    "termZh": "眼睛",
+    "partOfSpeech": "noun",
+    "phonetic": "/aɪ/",
+    "level": "A1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The body part used for seeing.",
+    "chinese": "眼睛接收光线并形成视觉信息。Dusky Dunes 需要定位眼睛、拍摄视网膜图像，再让模型进行筛查分析。",
+    "example": "Keep the eye still while the camera takes a picture.",
+    "exampleZh": "相机拍照时保持眼睛不动。"
+  },
+  {
+    "id": "eye-scan",
+    "term": "eye scan",
+    "termZh": "眼睛扫描",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/aɪ skæn/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "An image or measurement made by a device that examines the eye.",
+    "chinese": "眼睛扫描要先定位并对准眼睛，再由设备生成图像。操作环境和图像质量都会影响模型能否正确分析。",
+    "example": "Keep the eye still during the eye scan.",
+    "exampleZh": "进行眼睛扫描时要保持眼睛不动。"
+  },
+  {
+    "id": "fairness",
+    "term": "fairness",
+    "termZh": "公平性",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈfɛrnəs/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The quality of treating people and groups without unjust disadvantage.",
+    "chinese": "模型公平性关注不同人群和地区是否都得到合理表现。不能只看总体准确率，因为少数群体的问题可能被平均数掩盖。",
+    "example": "The team checks fairness across communities.",
+    "exampleZh": "团队检查模型在不同社区的公平性。"
+  },
+  {
+    "id": "feedback",
+    "term": "feedback",
+    "termZh": "反馈",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈfidˌbæk/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Information about a result that helps someone improve a system or action.",
+    "chinese": "反馈来自测试结果、医生复核和真实使用情况。有效反馈要说明具体问题，才能指导改进数据或流程。",
+    "example": "Field-test feedback leads to better training data.",
+    "exampleZh": "实地测试反馈促成更好的训练数据。"
+  },
+  {
+    "id": "field-condition",
+    "term": "field condition",
+    "termZh": "实地条件",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/fild kənˈdɪʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A real condition present where a system is actually used.",
+    "chinese": "实地条件可能包括不同光线、设备、网络和操作人员。实验室没有这些变化，因此必须到现场验证。",
+    "example": "Poor lighting is one field condition that affects the scan.",
+    "exampleZh": "较差光线是影响扫描的一种实地条件。"
+  },
+  {
+    "id": "field-test",
+    "term": "field test",
+    "termZh": "实地测试",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/fild tɛst/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "real-world test"
+    ],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A test carried out where a system will actually be used.",
+    "chinese": "实地测试把模型带到真实社区、设备和操作条件中检查。第一次测试暴露了实验室没有发现的数据偏差。",
+    "example": "The field test revealed a problem that the lab test missed.",
+    "exampleZh": "实地测试发现了实验室测试没有发现的问题。"
+  },
+  {
+    "id": "flood",
+    "term": "flood",
+    "termZh": "洪水",
+    "partOfSpeech": "noun",
+    "phonetic": "/flʌd/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A large amount of water covering land that is usually dry.",
+    "chinese": "洪水会让原本干燥的地面被水覆盖。Market Marshes 的任务是利用天气、河流和地面数据预测洪水并安全布置摊位。",
+    "example": "The river rose and caused a flood near the market.",
+    "exampleZh": "河水上涨，在市场附近引发了洪水。"
+  },
+  {
+    "id": "flood-forecast",
+    "term": "flood forecast",
+    "termZh": "洪水预报",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/flʌd ˈfɔrˌkæst/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "flood prediction"
+    ],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "A prediction of where and when flooding may happen and how serious it may be.",
+    "chinese": "洪水预报根据天气、河流和地面状况推测洪水可能何时何地发生及其严重程度。它的价值在于帮助人提前行动。",
+    "example": "The flood forecast gives the market time to prepare.",
+    "exampleZh": "洪水预报让市场有时间提前准备。"
+  },
+  {
+    "id": "flood-prone",
+    "term": "flood-prone",
+    "termZh": "易发生洪水的",
+    "partOfSpeech": "adjective",
+    "phonetic": "/flʌd proʊn/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Likely to experience flooding because of location or conditions.",
+    "chinese": "易发生洪水的地区可能地势低、靠近河流或排水能力有限。这个词描述长期倾向，不等于每次下雨都会被淹。",
+    "example": "Avoid placing a normal stall in a flood-prone area.",
+    "exampleZh": "不要把普通摊位放在易发生洪水的区域。"
+  },
+  {
+    "id": "flood-risk",
+    "term": "flood risk",
+    "termZh": "洪水风险",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/flʌd rɪsk/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The chance that a flood may happen and cause harm.",
+    "chinese": "洪水风险不只表示会不会发生，也包括可能造成多大影响。风险较高的区域不适合放普通摊位。",
+    "example": "Heavy rain increases flood risk near the river.",
+    "exampleZh": "强降雨会增加河边的洪水风险。"
+  },
+  {
+    "id": "focus",
+    "term": "focus",
+    "termZh": "对焦",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˈfoʊkɪs/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To adjust a camera so an image becomes clear.",
+    "chinese": "focus 在眼睛扫描中表示把图像调清楚。模糊图像可能无法可靠标注或分析，不能只因为成功拍照就直接使用。",
+    "example": "Focus the camera until the retinal image is clear.",
+    "exampleZh": "调整相机焦点，直到视网膜图像清晰。"
+  },
+  {
+    "id": "forecast",
+    "term": "forecast",
+    "termZh": "预报",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˈfɔrˌkæst/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To predict a future condition by using available information.",
+    "chinese": "forecast 是依据已有数据预报未来情况。洪水预报会给出可能性和严重程度，但真实天气仍有不确定性。",
+    "example": "The model forecasts a severe flood near the river.",
+    "exampleZh": "模型预报河边可能发生严重洪水。"
+  },
+  {
+    "id": "forest",
+    "term": "forest",
+    "termZh": "森林",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈfɔrɪst/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A large area covered mainly with trees.",
+    "chinese": "森林是 Market Marshes 前段收集环境数据的场景。玩家在这里寻找测量装置和物件，而不是把“森林”本身当作一种输入数据。",
+    "example": "Search the forest for the rainfall sensor.",
+    "exampleZh": "在森林里寻找降雨量传感器。"
+  },
+  {
+    "id": "full-name",
+    "term": "full name",
+    "termZh": "全名",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/fʊl neɪm/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A person's complete name rather than a short form or nickname.",
+    "chinese": "全名可以直接识别一个人，因此属于个人信息。Dusky Dunes 要在资料进入训练流程前把它遮盖。",
+    "example": "Redact the volunteer's full name from the profile.",
+    "exampleZh": "从资料中遮盖志愿者的全名。"
+  },
+  {
+    "id": "generalize",
+    "term": "generalize",
+    "termZh": "推广到新情况",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˈdʒɛnɚəˌlaɪz/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To work on new examples or conditions beyond the training data.",
+    "chinese": "模型能 generalize 表示它对没见过的人、地区和条件仍能找到有用规律，而不是只记住训练样本。",
+    "example": "The model must generalize to another community.",
+    "exampleZh": "模型必须能推广到另一个社区。"
+  },
+  {
+    "id": "geography",
+    "term": "geography",
+    "termZh": "地理条件",
+    "partOfSpeech": "noun",
+    "phonetic": "/dʒiˈɑɡrəfi/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The features and locations of places on Earth.",
+    "chinese": "地理条件包括地区位置、地形和环境差异。跨地区数据能帮助团队检查模型是否只适合一种地理背景。",
+    "example": "Geography can affect the conditions in a dataset.",
+    "exampleZh": "地理条件会影响数据集中的环境情况。"
+  },
+  {
+    "id": "grade",
+    "term": "grade",
+    "termZh": "评级",
+    "partOfSpeech": "verb",
+    "phonetic": "/ɡreɪd/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "To examine something and assign it a category or level.",
+    "chinese": "grade 在眼睛项目中表示医疗人员检查图像并给出病变等级或标签，不是给学生作业打分。",
+    "example": "Three doctors grade the image independently.",
+    "exampleZh": "三位医生独立对图像评级。"
+  },
+  {
+    "id": "grader",
+    "term": "grader",
+    "termZh": "标注医生",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈɡreɪdɚ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "A trained person who examines an example and assigns a label or grade.",
+    "chinese": "grader 是检查眼底图像并给出判断的医疗专业人员。多位标注者能帮助发现分歧和困难病例。",
+    "example": "Each grader examines the retinal image independently.",
+    "exampleZh": "每位标注医生独立检查视网膜图像。"
+  },
+  {
+    "id": "habitat",
+    "term": "habitat",
+    "termZh": "栖息环境",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈhæbəˌtæt/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The natural type of place where a person, animal, or plant lives.",
+    "chinese": "habitat 在本关用于区分沙漠、湿地、沿海和雪地等环境。它帮助检查数据覆盖范围，不表示环境类别能单独决定眼病。",
+    "example": "The dataset needs examples from every habitat.",
+    "exampleZh": "数据集需要包含来自每种栖息环境的例子。"
+  },
+  {
+    "id": "hide",
+    "term": "hide",
+    "termZh": "隐藏",
+    "partOfSpeech": "verb",
+    "phonetic": "/haɪd/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To keep something from being seen.",
+    "chinese": "hide 在隐私任务中表示让姓名、地址或照片不再可见。隐藏方式还要确保资料之后不会被轻易恢复或误用。",
+    "example": "Hide the address before sharing the profile.",
+    "exampleZh": "分享个人资料前隐藏住址。"
+  },
+  {
+    "id": "high-ground",
+    "term": "high ground",
+    "termZh": "高地",
+    "partOfSpeech": "noun",
+    "phonetic": "/haɪ ɡraʊnd/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Land that is higher than the surrounding area.",
+    "chinese": "高地通常比附近低地更不容易被洪水覆盖。它能帮助理解安全位置，但最终仍要依据具体预测地图。",
+    "example": "Move supplies to high ground before the flood.",
+    "exampleZh": "洪水到来前把物资移到高地。"
+  },
+  {
+    "id": "high-uv",
+    "term": "high UV",
+    "termZh": "高紫外线",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/haɪ ˌjuˈvi/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A category showing that ultraviolet radiation is strong.",
+    "chinese": "high UV 是关卡中的紫外线强度等级之一。团队用不同等级检查数据覆盖，而不是把 UV 等级直接当成医生诊断。",
+    "example": "The new data includes a region with high UV.",
+    "exampleZh": "新数据包含一个高紫外线地区。"
+  },
+  {
+    "id": "historical-data",
+    "term": "historical data",
+    "termZh": "历史数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/hɪˈstɔrɪkəl ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Information recorded about events that happened in the past.",
+    "chinese": "历史数据记录已经发生的天气、河流和洪水情况。模型用过去的例子学习和测试，但过去的规律不能保证未来完全相同。",
+    "example": "Historical data shows which conditions came before floods.",
+    "exampleZh": "历史数据显示哪些条件曾出现在洪水之前。"
+  },
+  {
+    "id": "human-decision",
+    "term": "human decision",
+    "termZh": "人的决定",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈjumən dɪˈsɪʒən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A choice made by a person who considers evidence and takes responsibility.",
+    "chinese": "人的决定会综合模型结果、风险、规则和具体情境。医疗筛查和公共安全都不能把最终责任交给模型。",
+    "example": "A doctor makes the final human decision.",
+    "exampleZh": "医生作出最终的人的决定。"
+  },
+  {
+    "id": "human-judgment",
+    "term": "human judgment",
+    "termZh": "人的判断",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈjumən ˈdʒʌdʒmənt/",
+    "level": "B2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A decision made by people after considering evidence, context, and responsibility.",
+    "chinese": "人的判断把模型输出放回真实情境中解释，并决定如何行动。它不是随意否定 AI，而是补充目标、风险和责任。",
+    "example": "Human judgment turns the forecast into a safety decision.",
+    "exampleZh": "人的判断把预报转化为安全决策。"
+  },
+  {
+    "id": "human-oversight",
+    "term": "human oversight",
+    "termZh": "人工监督",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈjumən ˈoʊvɚˌsaɪt/",
+    "level": "B2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "oversight"
+    ],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ],
+    "simpleEnglish": "People checking, guiding, and taking responsibility for how an AI system is used.",
+    "chinese": "人工监督指人持续检查模型、处理例外、作出最终决定并承担责任。眼病筛查需要医生复核，洪水预测也需要人决定如何预警和行动。",
+    "example": "Medical AI needs human oversight in real clinical work.",
+    "exampleZh": "医疗 AI 在真实临床工作中需要人工监督。"
+  },
+  {
+    "id": "identify",
+    "term": "identify",
+    "termZh": "识别",
+    "partOfSpeech": "verb",
+    "phonetic": "/aɪˈdɛntəˌfaɪ/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To recognize what or who something is.",
+    "chinese": "identify 在隐私任务中表示找出哪些字段能认出志愿者。识别个人信息之后，才能决定遮盖、拒绝或批准。",
+    "example": "Identify every piece of personal information.",
+    "exampleZh": "识别每一项个人信息。"
+  },
+  {
+    "id": "identity",
+    "term": "identity",
+    "termZh": "身份",
+    "partOfSpeech": "noun",
+    "phonetic": "/aɪˈdɛntəˌti/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Who a person is, shown by information that can distinguish them from others.",
+    "chinese": "身份可能由姓名、地址、照片或多项资料组合揭示。即使单个字段不明显，组合后也可能认出个人。",
+    "example": "The photo can reveal a volunteer's identity.",
+    "exampleZh": "照片可能暴露志愿者的身份。"
+  },
+  {
+    "id": "image-quality",
+    "term": "image quality",
+    "termZh": "图像质量",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈɪmɪdʒ kˈwɑləti/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ],
+    "simpleEnglish": "How clear and usable an image is for its intended task.",
+    "chinese": "图像质量包括清晰度、对准程度和是否能看见关键部位。低质量眼底图像不应被强行分类。",
+    "example": "Check image quality before accepting the scan.",
+    "exampleZh": "接受扫描前检查图像质量。"
+  },
+  {
+    "id": "improvement",
+    "term": "improvement",
+    "termZh": "改进",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌɪmˈpruvmənt/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A change that makes something work better.",
+    "chinese": "改进要针对测试发现的具体问题，例如补足数据缺口或提高标签可靠性。只重新训练而不改变原因，不一定带来改进。",
+    "example": "Better regional data leads to an improvement.",
+    "exampleZh": "更好的地区数据带来改进。"
+  },
+  {
+    "id": "inches",
+    "term": "inches",
+    "termZh": "英寸",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈɪntʃɪz/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Units of length equal to 2.54 centimeters each.",
+    "chinese": "inches 是关卡表格中表示降雨量的单位之一。检查数值时必须同时看单位，避免误解大小。",
+    "example": "The table records rainfall in inches.",
+    "exampleZh": "表格用英寸记录降雨量。"
+  },
+  {
+    "id": "incorrect-prediction",
+    "term": "incorrect prediction",
+    "termZh": "错误预测",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌɪnkɚˈɛkt priˈdɪkʃən/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A prediction that does not match the known or actual outcome.",
+    "chinese": "错误预测表示模型结果与实际发生的情况不同。分析错误出现在哪些条件下，比只计算一个总分更能帮助改进模型。",
+    "example": "The incorrect prediction missed a severe flood.",
+    "exampleZh": "这个错误预测漏掉了一场严重洪水。"
+  },
+  {
+    "id": "incorrect-result",
+    "term": "incorrect result",
+    "termZh": "错误结果",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌɪnkɚˈɛkt riˈzʌlt/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A result that does not match the trusted answer used for checking.",
+    "chinese": "错误结果可能把有问题的图像判断为正常，也可能相反。不同错误造成的后果不同，需要人工复核。",
+    "example": "A doctor reviews every incorrect result.",
+    "exampleZh": "医生复核每个错误结果。"
+  },
+  {
+    "id": "input-data",
+    "term": "input data",
+    "termZh": "输入数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈɪnˌpʊt ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "model input"
+    ],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Information given to a model so it can learn or produce a result.",
+    "chinese": "输入数据就是交给模型处理的资料。洪水关输入天气和河流数据，眼睛关输入视网膜图像；输入与任务无关或质量很差时，模型的结果也很难可靠。",
+    "example": "Rainfall is useful input data for the flood model.",
+    "exampleZh": "降雨量是洪水模型有用的输入数据。"
+  },
+  {
+    "id": "irrelevant-data",
+    "term": "irrelevant data",
+    "termZh": "无关数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌɪˈrɛləvənt ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Data that does not help answer the current question.",
+    "chinese": "无关数据虽然可能真实准确，却对当前任务没有帮助。预测洪水时，冰沙销量和镇上八卦就是干扰项，不应被选作输入。",
+    "example": "Remove irrelevant data before training the flood model.",
+    "exampleZh": "训练洪水模型前移除无关数据。"
+  },
+  {
+    "id": "keep",
+    "term": "keep",
+    "termZh": "保留",
+    "partOfSpeech": "verb",
+    "phonetic": "/kip/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To leave something in a dataset or selection instead of removing it.",
+    "chinese": "keep 表示检查后保留可用的数据。保留的理由应是资料合理、相关并符合规则，而不是因为它看起来熟悉。",
+    "example": "Keep the rainfall value after checking its unit.",
+    "exampleZh": "检查单位后保留这个降雨量数值。"
+  },
+  {
+    "id": "lab-test",
+    "term": "lab test",
+    "termZh": "实验室测试",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/læb tɛst/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A test performed under controlled laboratory conditions.",
+    "chinese": "实验室测试的设备、环境和步骤通常较容易控制。模型在实验室表现好只是第一步，还要在真实社区进行实地测试。",
+    "example": "The model was accurate in the lab test.",
+    "exampleZh": "模型在实验室测试中表现准确。"
+  },
+  {
+    "id": "label",
+    "term": "label",
+    "termZh": "标签",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈleɪbəl/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "An answer or category attached to an example in a dataset.",
+    "chinese": "标签是附在一条数据旁的已知答案。眼睛图像的标签应由合格人员判断并复核，不能把模型自己的预测再当作正确答案教给它。",
+    "example": "The model learns from the image and its label.",
+    "exampleZh": "模型从图像及其标签中学习。"
+  },
+  {
+    "id": "label-an-image",
+    "term": "label an image",
+    "termZh": "给图像加标签",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/ˈleɪbəl ən ˈɪmɪdʒ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To attach an answer or category to an image.",
+    "chinese": "给图像加标签是由医生查看视网膜图像并记录判断。遇到分歧时要比较和讨论，不能让一个未经复核的答案直接进入训练数据。",
+    "example": "Three doctors label an image independently.",
+    "exampleZh": "三位医生分别独立给一张图像加标签。"
+  },
+  {
+    "id": "lead-time",
+    "term": "lead time",
+    "termZh": "提前量",
+    "partOfSpeech": "noun",
+    "phonetic": "/lid taɪm/",
+    "level": "B2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "GOOGLE-FLOOD-PAPER"
+    ],
+    "simpleEnglish": "The amount of time between a warning and the event it predicts.",
+    "chinese": "洪水预警提前量越充足，社区越有时间转移人员、保护物资和安排救援。更早也必须以可靠预测为基础。",
+    "example": "A longer lead time helps families prepare.",
+    "exampleZh": "更长的提前量帮助家庭做好准备。"
+  },
+  {
+    "id": "learn",
+    "term": "learn",
+    "termZh": "学习",
+    "partOfSpeech": "verb",
+    "phonetic": "/lɝn/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "learning"
+    ],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To gain knowledge or a useful pattern from information or experience.",
+    "chinese": "learn 在 AI 语境中表示模型从许多训练例子中调整计算并找到规律，不是像人一样理解世界。学过训练数据后仍要用新数据测试。",
+    "example": "The model learns from past flood records.",
+    "exampleZh": "模型从过去的洪水记录中学习。"
+  },
+  {
+    "id": "limitation",
+    "term": "limitation",
+    "termZh": "局限",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌlɪmɪˈteɪʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A condition that restricts what something can do or how well it works.",
+    "chinese": "局限说明模型在哪些数据、地区或设备条件下可能表现不好。公开局限能帮助使用者安排复核和安全措施。",
+    "example": "The report explains a limitation of the model.",
+    "exampleZh": "报告解释了模型的一项局限。"
+  },
+  {
+    "id": "local-condition",
+    "term": "local condition",
+    "termZh": "当地条件",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈloʊkəl kənˈdɪʃən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A condition specific to a particular place.",
+    "chinese": "当地条件可能包括环境、设备、语言和工作流程。模型换到新地点时要检查这些差异是否影响表现。",
+    "example": "The field test includes each local condition.",
+    "exampleZh": "实地测试包含各项当地条件。"
+  },
+  {
+    "id": "locate-the-eye",
+    "term": "locate the eye",
+    "termZh": "定位眼睛",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/ˈloʊˌkeɪt ði aɪ/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To find the eye in the correct place for scanning.",
+    "chinese": "locate the eye 是先在扫描画面中找到眼睛的位置。只有目标位于设备可拍摄的范围内，后面的对准和扫描才有意义。",
+    "example": "Locate the eye before you align the camera.",
+    "exampleZh": "对准相机前先定位眼睛。"
+  },
+  {
+    "id": "location",
+    "term": "location",
+    "termZh": "位置",
+    "partOfSpeech": "noun",
+    "phonetic": "/loʊˈkeɪʃən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The place where something is or happens.",
+    "chinese": "位置既可标记数据来自哪里，也可决定摊位面对的洪水风险。使用时要分清它是资料字段还是地图地点。",
+    "example": "Choose a safe location for the market stall.",
+    "exampleZh": "为市场摊位选择安全位置。"
+  },
+  {
+    "id": "low-uv",
+    "term": "low UV",
+    "termZh": "低紫外线",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/loʊ ˌjuˈvi/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A category showing that ultraviolet radiation is weak.",
+    "chinese": "low UV 是关卡用来描述环境的一种紫外线强度等级。团队要检查不同等级是否都有数据，不能把低 UV 当成“完全没有紫外线”。",
+    "example": "The dataset includes a wetland with low UV.",
+    "exampleZh": "数据集包含一个低紫外线的湿地地区。"
+  },
+  {
+    "id": "machine-learning",
+    "term": "machine learning",
+    "termZh": "机器学习",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/məˈʃin ˈlɝnɪŋ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-ABOUT"
+    ],
+    "simpleEnglish": "A way of building computer systems that learn patterns from data.",
+    "chinese": "机器学习让模型通过例子调整并寻找规律，而不是由人写出每种情况的固定答案。数据和测试方式会直接影响结果。",
+    "example": "Machine learning can find patterns in flood data.",
+    "exampleZh": "机器学习可以在洪水数据中寻找规律。"
+  },
+  {
+    "id": "majority-decision",
+    "term": "majority decision",
+    "termZh": "多数决定",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/məˈdʒɔrəti dɪˈsɪʒən/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A decision based on the answer chosen by more than half of a group.",
+    "chinese": "多数决定表示三位医生中至少两位选择相同答案。它能帮助建立标签，但不等于人多就永远正确，仍要检查分歧和困难图像。",
+    "example": "Two doctors agreed, so their label became the majority decision.",
+    "exampleZh": "两位医生意见一致，因此他们的标签成为多数决定。"
+  },
+  {
+    "id": "map",
+    "term": "map",
+    "termZh": "地图",
+    "partOfSpeech": "noun",
+    "phonetic": "/mæp/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A picture that shows where places or features are located.",
+    "chinese": "map 用位置和符号表示场景。Market Marshes 的洪水地图用不同区域显示预测结果，玩家据此移动摊位。",
+    "example": "Use the map to find a safe place for the stall.",
+    "exampleZh": "使用地图为摊位寻找安全位置。"
+  },
+  {
+    "id": "map-board",
+    "term": "map board",
+    "termZh": "地图板",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/mæp bɔrd/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A board in the Quest that displays a map or location information.",
+    "chinese": "地图板是森林中的一个可收集场景物件，代表 elevation 数据。它与最后显示洪水区域的预测地图用途不同。",
+    "example": "Collect elevation data from the map board.",
+    "exampleZh": "从地图板收集海拔数据。"
+  },
+  {
+    "id": "market",
+    "term": "market",
+    "termZh": "市场",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈmɑrkɪt/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A place where people buy and sell goods.",
+    "chinese": "市场是 Market Marshes 需要保护的主要场景。洪水预测完成后，玩家要根据风险区域重新安排市场摊位。",
+    "example": "The market prepares before the flood arrives.",
+    "exampleZh": "市场在洪水到来前做好准备。"
+  },
+  {
+    "id": "market-marsh",
+    "term": "market marsh",
+    "termZh": "Market Marshes 关卡",
+    "partOfSpeech": "proper noun",
+    "phonetic": "/ˈmɑrkɪt mɑrʃ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The AI Quest about selecting data, training a model, testing predictions, and acting on flood risk.",
+    "chinese": "Market Marshes 是以洪水预测为背景的关卡，学习收集与清洗数据、训练和评估模型，再利用预测安全布置市场。",
+    "example": "Market Marsh begins with environmental data collection.",
+    "exampleZh": "Market Marshes 从收集环境数据开始。"
+  },
+  {
+    "id": "market-stall",
+    "term": "market stall",
+    "termZh": "市场摊位",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmɑrkɪt stɔl/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A small stand where a seller offers goods in a market.",
+    "chinese": "市场摊位是最后阶段需要安全布置的物件。普通摊位只能放在蓝区，高脚摊位还可以放在黄色区域。",
+    "example": "Place the market stall in a safe location.",
+    "exampleZh": "把市场摊位放在安全地点。"
+  },
+  {
+    "id": "measurement",
+    "term": "measurement",
+    "termZh": "测量结果",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈmɛʒɚmənt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A number or amount found by measuring something.",
+    "chinese": "测量结果来自雨量计、温度计或其他设备。它必须带有正确单位和来源，异常时还要检查设备或记录。",
+    "example": "The rainfall measurement includes a unit.",
+    "exampleZh": "降雨量测量结果包含单位。"
+  },
+  {
+    "id": "medium-uv",
+    "term": "medium UV",
+    "termZh": "中等紫外线",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmidiəm ˌjuˈvi/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A category showing that ultraviolet radiation is neither low nor high.",
+    "chinese": "medium UV 是关卡中的中等紫外线等级。它与 low、high、very high 一起用来检查训练数据的环境覆盖。",
+    "example": "Add examples from a region with medium UV.",
+    "exampleZh": "加入来自中等紫外线地区的例子。"
+  },
+  {
+    "id": "mild-flood",
+    "term": "mild flood",
+    "termZh": "轻度洪水",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/maɪld flʌd/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A flood that is less serious but can still cover low ground.",
+    "chinese": "轻度洪水的危险和水深低于严重洪水，但仍可能损坏普通摊位。关卡允许高脚摊位进入对应黄色区域。",
+    "example": "A tall stall can handle the mild flood zone.",
+    "exampleZh": "高脚摊位可以放在轻度洪水区域。"
+  },
+  {
+    "id": "mild-flood-expected",
+    "term": "mild flood expected",
+    "termZh": "预计有轻度洪水",
+    "partOfSpeech": "phrase",
+    "phonetic": "/maɪld flʌd ɪkˈspɛktɪd/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A forecast message saying that a less serious flood is likely.",
+    "chinese": "mild flood expected 是黄色区域的预测提示，表示可能出现轻度洪水。它描述预期情况，不是已经发生的事实。",
+    "example": "The yellow area says mild flood expected.",
+    "exampleZh": "黄色区域显示预计有轻度洪水。"
+  },
+  {
+    "id": "missing-value",
+    "term": "missing value",
+    "termZh": "缺失值",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmɪsɪŋ ˈvælju/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A piece of data that should be present but is empty.",
+    "chinese": "缺失值表示表格中本来应该有数字或答案的位置是空的。关卡用 <missing> 标出一条没有记录的降雨量。",
+    "example": "The rainfall column has one missing value.",
+    "exampleZh": "降雨量这一列有一个缺失值。"
+  },
+  {
+    "id": "model-output",
+    "term": "model output",
+    "termZh": "模型输出",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmɑdəl ˈaʊtˌpʊt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The result a model produces after processing input data.",
+    "chinese": "模型输出可以是洪水是否发生及严重程度的预测。它要经过解释和验证，不能直接当成现实事实或最终决定。",
+    "example": "The market planner checks the model output.",
+    "exampleZh": "市场规划人员检查模型输出。"
+  },
+  {
+    "id": "model-performance",
+    "term": "model performance",
+    "termZh": "模型表现",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmɑdəl pɚˈfɔrməns/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "How well a model works on a chosen task and set of conditions.",
+    "chinese": "模型表现包括准确率、不同群体的结果和真实使用稳定性。一个实验室分数不能概括全部表现。",
+    "example": "Model performance changed in another region.",
+    "exampleZh": "模型在另一个地区的表现发生了变化。"
+  },
+  {
+    "id": "model-training",
+    "term": "model training",
+    "termZh": "模型训练",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈmɑdəl ˈtreɪnɪŋ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The process in which a model learns patterns from examples.",
+    "chinese": "模型训练是把许多例子交给模型，让它调整内部计算并学习规律的过程。训练完成只表示模型学过这些数据，不代表它已经能在所有真实场景中可靠工作。",
+    "example": "Model training uses past examples instead of future events.",
+    "exampleZh": "模型训练使用过去的例子，而不是未来事件。"
+  },
+  {
+    "id": "month",
+    "term": "month",
+    "termZh": "月份",
+    "partOfSpeech": "noun",
+    "phonetic": "/mʌnθ/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "One of the twelve named parts of a year.",
+    "chinese": "month 在历史洪水数据中表示记录发生的月份。月份要与年份、地点和测量值一起看，才能还原当时条件。",
+    "example": "Check the month of each historical flood.",
+    "exampleZh": "检查每次历史洪水发生的月份。"
+  },
+  {
+    "id": "move",
+    "term": "move",
+    "termZh": "移动",
+    "partOfSpeech": "verb",
+    "phonetic": "/muv/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To change the position of something.",
+    "chinese": "move 在最后阶段表示把摊位从危险区移到允许的位置。移动动作要依据预测地图和摊位高度，不是随意换位置。",
+    "example": "Move the normal stall away from the red zone.",
+    "exampleZh": "把普通摊位移出红区。"
+  },
+  {
+    "id": "no-flood-expected",
+    "term": "no flood expected",
+    "termZh": "预计无洪水",
+    "partOfSpeech": "phrase",
+    "phonetic": "/noʊ flʌd ɪkˈspɛktɪd/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A forecast message saying that flooding is not currently expected.",
+    "chinese": "no flood expected 是蓝区的预测提示。它表示现有模型没有预测洪水，并不等于未来绝对不可能发生洪水。",
+    "example": "Place the normal stall where no flood is expected.",
+    "exampleZh": "把普通摊位放在预计无洪水的区域。"
+  },
+  {
+    "id": "normal-stall",
+    "term": "normal stall",
+    "termZh": "普通摊位",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈnɔrməl stɔl/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A market stand that is not raised above the ground.",
+    "chinese": "普通摊位贴近地面，更容易受积水影响。关卡只允许把它放在预计无洪水的蓝区。",
+    "example": "A normal stall must stay in the blue zone.",
+    "exampleZh": "普通摊位必须放在蓝区。"
+  },
+  {
+    "id": "output",
+    "term": "output",
+    "termZh": "输出",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈaʊtˌpʊt/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Information or a result produced by a system.",
+    "chinese": "输出是系统处理输入后产生的结果。它可能需要转成预警、复核任务或人的决定，才能产生实际作用。",
+    "example": "The team treats the model output as evidence, not a final decision.",
+    "exampleZh": "团队把模型输出当作证据，而不是最终决定。"
+  },
+  {
+    "id": "pattern",
+    "term": "pattern",
+    "termZh": "规律",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈpætɚn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Something that happens in a repeated or recognizable way.",
+    "chinese": "pattern 是能反复出现、可以被认出的规律。模型会寻找哪些输入经常和某种结果一起出现，但发现规律不等于理解原因，也不保证下一次一定相同。",
+    "example": "The model found a pattern between heavy rain and floods.",
+    "exampleZh": "模型发现了强降雨与洪水之间的规律。"
+  },
+  {
+    "id": "permission",
+    "term": "permission",
+    "termZh": "许可",
+    "partOfSpeech": "noun",
+    "phonetic": "/pɚˈmɪʃən/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Agreement or authority allowing someone to do something.",
+    "chinese": "permission 说明谁可以查看或使用资料。得到一次许可不等于可以无限分享，使用方式仍要符合具体范围。",
+    "example": "Only people with permission may open the record.",
+    "exampleZh": "只有获得许可的人才能打开记录。"
+  },
+  {
+    "id": "personal-information",
+    "term": "personal information",
+    "termZh": "个人信息",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈpɝsɪnəl ˌɪnˌfɔrˈmeɪʃən/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "private information"
+    ],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Information that can identify a person or reveal private facts about them.",
+    "chinese": "个人信息包括能认出某个人或透露其私人情况的资料。在 Dusky Dunes 中，full name、address 和 photo 都要先识别并妥善处理，不能因为资料对训练有用就直接公开。",
+    "example": "A home address is personal information.",
+    "exampleZh": "家庭住址属于个人信息。"
+  },
+  {
+    "id": "photo",
+    "term": "photo",
+    "termZh": "照片",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈfoʊˌtoʊ/",
+    "level": "A1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A picture made with a camera.",
+    "chinese": "photo 在志愿者资料中可能直接显示一个人的身份，因此属于个人信息。资料用于训练前应按规则遮盖或移除。",
+    "example": "Redact the volunteer's photo before approving the profile.",
+    "exampleZh": "批准资料前遮盖志愿者的照片。"
+  },
+  {
+    "id": "place",
+    "term": "place",
+    "termZh": "放置",
+    "partOfSpeech": "verb",
+    "phonetic": "/pleɪs/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To put something in a particular position.",
+    "chinese": "place 表示把摊位放到选定区域。合适位置取决于地图颜色和摊位类型，不能只看哪里有空位。",
+    "example": "Place the tall stall in the yellow or blue zone.",
+    "exampleZh": "把高脚摊位放在黄色或蓝色区域。"
+  },
+  {
+    "id": "positive-impact",
+    "term": "positive impact",
+    "termZh": "积极影响",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈpɑzətɪv ˈɪmpækt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A helpful change or effect on people or the world.",
+    "chinese": "积极影响是更早预警、减少损害或扩大筛查机会等真实好处。它需要人的行动和完整流程，不能只由模型分数证明。",
+    "example": "An early warning can have a positive impact.",
+    "exampleZh": "预警可以产生积极影响。"
+  },
+  {
+    "id": "prediction",
+    "term": "prediction",
+    "termZh": "预测",
+    "partOfSpeech": "noun",
+    "phonetic": "/priˈdɪkʃən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "predict"
+    ],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A result about what is likely to happen or be true.",
+    "chinese": "prediction 是模型根据输入数据给出的预测结果。它可能是洪水是否发生，也可能是图像是否显示病变；预测不是保证，更不能自动代替人的行动或医生诊断。",
+    "example": "Compare the prediction with what actually happened.",
+    "exampleZh": "把预测与实际发生的情况进行比较。"
+  },
+  {
+    "id": "prepare",
+    "term": "prepare",
+    "termZh": "准备",
+    "partOfSpeech": "verb",
+    "phonetic": "/priˈpɛr/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To get ready for something that may happen.",
+    "chinese": "prepare 表示在危险到来前安排人员、物资和安全位置。洪水预报提供的提前量让这种准备成为可能。",
+    "example": "The market uses the forecast to prepare.",
+    "exampleZh": "市场利用预报做好准备。"
+  },
+  {
+    "id": "press-space",
+    "term": "press Space",
+    "termZh": "按空格键",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/prɛs speɪs/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To push the keyboard's Space key to perform an action.",
+    "chinese": "press Space 是眼睛扫描阶段的明确操作提示。只有定位并对准眼睛后再按空格键，才能取得对应扫描结果。",
+    "example": "Press Space when the eye is centered.",
+    "exampleZh": "眼睛位于中央时按空格键。"
+  },
+  {
+    "id": "privacy",
+    "term": "privacy",
+    "termZh": "隐私",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈpraɪvəsi/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A person's right to control who can see or use information about them.",
+    "chinese": "隐私表示个人有权决定自己的资料由谁查看、怎样使用。即使数据能帮助训练模型，也不能因此忽略志愿者的隐私。",
+    "example": "Protect each volunteer's privacy before using the data.",
+    "exampleZh": "使用数据前要保护每位志愿者的隐私。"
+  },
+  {
+    "id": "proceed",
+    "term": "proceed",
+    "termZh": "继续进行",
+    "partOfSpeech": "verb",
+    "phonetic": "/prəˈsid/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To move on to the next step after the current step is ready.",
+    "chinese": "proceed 表示当前步骤满足条件后进入下一步。它强调按流程推进，例如先处理隐私或清洗数据，再开始训练。",
+    "example": "Proceed only after the private details are removed.",
+    "exampleZh": "只有移除私人信息后才能继续。"
+  },
+  {
+    "id": "profile",
+    "term": "profile",
+    "termZh": "个人资料",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈproʊfaɪl/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A record containing information about a person.",
+    "chinese": "profile 是汇集姓名、地址、照片等内容的个人资料。使用前要逐项检查，不能因为整份资料看起来正常就忽略其中的敏感信息。",
+    "example": "Review every profile before approving it.",
+    "exampleZh": "批准前审核每份个人资料。"
+  },
+  {
+    "id": "protect-privacy",
+    "term": "protect privacy",
+    "termZh": "保护隐私",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/prəˈtɛkt ˈpraɪvəsi/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To keep personal information from being seen or used without proper permission.",
+    "chinese": "保护隐私包括识别个人信息、遮盖敏感部分、限制访问并遵守同意范围。只把文件改名或藏起来并不一定足够。",
+    "example": "Redact the address to protect privacy.",
+    "exampleZh": "遮盖住址以保护隐私。"
+  },
+  {
+    "id": "pupil",
+    "term": "pupil",
+    "termZh": "瞳孔",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈpjupəl/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The dark opening in the center of the eye that lets light enter.",
+    "chinese": "瞳孔位于眼睛前部，让光进入；视网膜位于眼球后部感受光。扫描时需要正确对准眼睛，但两者不是同一个部位。",
+    "example": "The camera is centered on the pupil.",
+    "exampleZh": "相机对准瞳孔中央。"
+  },
+  {
+    "id": "quest-report",
+    "term": "quest report",
+    "termZh": "关卡报告",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/kwɛst riˈpɔrt/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A summary produced after the Quest tasks are completed.",
+    "chinese": "关卡报告回顾玩家收集、训练、评估和行动的过程。它总结学习步骤，不是现实洪水系统的正式技术报告。",
+    "example": "The Quest report shows every completed step.",
+    "exampleZh": "关卡报告显示每个已完成步骤。"
+  },
+  {
+    "id": "rain-gauge",
+    "term": "rain gauge",
+    "termZh": "雨量计",
+    "partOfSpeech": "noun",
+    "phonetic": "/reɪn ɡeɪdʒ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An instrument that measures how much rain has fallen.",
+    "chinese": "雨量计收集某地一段时间的降雨量。它产生的是测量数据，不是直接告诉人洪水一定会发生。",
+    "example": "The rain gauge records today's rainfall.",
+    "exampleZh": "雨量计记录今天的降雨量。"
+  },
+  {
+    "id": "rainfall",
+    "term": "rainfall",
+    "termZh": "降雨量",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈreɪnˌfɔl/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "precipitation"
+    ],
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA",
+      "GOOGLE-FLOOD-PAPER"
+    ],
+    "simpleEnglish": "The amount of rain that falls in a place during a certain time.",
+    "chinese": "降雨量不是只说“正在下雨”，而是记录某地一段时间内下了多少雨。在 Market Marshes 中，它是判断洪水风险的重要数据之一。",
+    "example": "Heavy rainfall can make the river rise quickly.",
+    "exampleZh": "强降雨会让河水快速上涨。"
+  },
+  {
+    "id": "red-zone",
+    "term": "red zone",
+    "termZh": "红区",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/rɛd zoʊn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An area on the Quest map where a severe flood is expected.",
+    "chinese": "红区表示预计会发生严重洪水，普通摊位和高脚摊位都不能放在那里。它是模型预测形成的行动提示。",
+    "example": "Move every stall out of the red zone.",
+    "exampleZh": "把所有摊位移出红区。"
+  },
+  {
+    "id": "redact",
+    "term": "redact",
+    "termZh": "遮盖敏感信息",
+    "partOfSpeech": "verb",
+    "phonetic": "/rɪˈdækt/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To hide or remove sensitive parts of a record before it is shared.",
+    "chinese": "redact 是在资料被使用或分享前遮盖敏感部分。它不是丢掉整份记录，而是隐藏姓名、地址、照片等不应公开的内容，再判断剩余资料能否使用。",
+    "example": "Redact the volunteer's name before approving the record.",
+    "exampleZh": "批准这条记录前，先遮盖志愿者的姓名。"
+  },
+  {
+    "id": "region",
+    "term": "region",
+    "termZh": "地区",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈridʒən/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A particular area of a country or the world.",
+    "chinese": "region 用来区分志愿者和环境来自哪里。检查多个地区的数据能帮助发现模型是否只对某些地方表现良好。",
+    "example": "Compare model accuracy in every region.",
+    "exampleZh": "比较模型在每个地区的准确率。"
+  },
+  {
+    "id": "relevant-data",
+    "term": "relevant data",
+    "termZh": "相关数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈrɛləvənt ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "important data",
+      "useful data"
+    ],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Data that helps answer the question being studied.",
+    "chinese": "相关数据是对当前任务真正有帮助的数据。要预测洪水，降雨量和河流流量有用；冰沙销量与这个问题无关，不能因为它也是数字就交给模型。",
+    "example": "Choose relevant data before training the model.",
+    "exampleZh": "训练模型前要先选出相关数据。"
+  },
+  {
+    "id": "reliable",
+    "term": "reliable",
+    "termZh": "可靠的",
+    "partOfSpeech": "adjective",
+    "phonetic": "/riˈlaɪəbəl/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [
+      "reliability"
+    ],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "Working well and producing results that can be trusted under the needed conditions.",
+    "chinese": "可靠不只表示一次测试分数高，还要求数据合适、不同环境表现稳定，并有人持续检查。模型结果仍可能有不确定性。",
+    "example": "A reliable model must work beyond the lab.",
+    "exampleZh": "可靠的模型必须能在实验室之外工作。"
+  },
+  {
+    "id": "remove",
+    "term": "remove",
+    "termZh": "移除",
+    "partOfSpeech": "verb",
+    "phonetic": "/riˈmuv/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To take something away from a place, record, or selection.",
+    "chinese": "remove 在关卡中可能表示移除错误数据、敏感内容或不合适的选择。要先说明移除原因，不能把所有不确定的资料都直接删除。",
+    "example": "Remove the impossible temperature from the dataset.",
+    "exampleZh": "从数据集中移除不可能的温度值。"
+  },
+  {
+    "id": "representative-data",
+    "term": "representative data",
+    "termZh": "有代表性的数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌrɛprɪˈzɛntətɪv ˈdeɪtə/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Data that fairly reflects the people and conditions where a model will be used.",
+    "chinese": "有代表性的数据不是种类看起来很多，而是合理反映模型未来服务的人群和条件。缺少某类真实用户时，数据就可能不具代表性。",
+    "example": "The training set needs representative data from every service region.",
+    "exampleZh": "训练集需要包含每个服务地区的代表性数据。"
+  },
+  {
+    "id": "responsible-ai",
+    "term": "responsible AI",
+    "termZh": "负责任的 AI",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/rɪˈspɑnsəbəl ˌeɪˈaɪ/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "The practice of designing and using AI with attention to people, safety, fairness, and accountability.",
+    "chinese": "负责任的 AI 要求从目标、数据、测试到使用持续考虑隐私、公平、安全和责任，而不是上线前做一次检查。",
+    "example": "Responsible AI requires human oversight.",
+    "exampleZh": "负责任的 AI 需要人工监督。"
+  },
+  {
+    "id": "retina",
+    "term": "retina",
+    "termZh": "视网膜",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈrɛtənə/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "The light-sensitive layer at the back of the eye that sends visual information to the brain.",
+    "chinese": "视网膜位于眼球后部，负责感受光并把视觉信息传给大脑。Dusky Dunes 扫描和分析的是这一部分；它不是眼球最外面的透明表面。",
+    "example": "The camera takes a clear picture of the retina.",
+    "exampleZh": "相机会拍下清晰的视网膜图像。"
+  },
+  {
+    "id": "retinal-image",
+    "term": "retinal image",
+    "termZh": "视网膜图像",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈrɛtənəl ˈɪmɪdʒ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ],
+    "simpleEnglish": "A picture of the retina used to examine the back of the eye.",
+    "chinese": "视网膜图像也可理解为眼底照片。模型从大量这类图像中学习，但图像必须清晰，并配有可靠的医生标签。",
+    "example": "Each retinal image needs a trustworthy label.",
+    "exampleZh": "每张视网膜图像都需要可信的标签。"
+  },
+  {
+    "id": "retrain",
+    "term": "retrain",
+    "termZh": "重新训练",
+    "partOfSpeech": "verb",
+    "phonetic": "/riˈtreɪn/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To train a model again with changed or improved data.",
+    "chinese": "retrain 是改善数据或标签后重新训练模型。它不是只把原按钮再按一次，而是要让新的、更有代表性的资料真正进入训练。",
+    "example": "Retrain the model after improving the dataset.",
+    "exampleZh": "改善数据集后重新训练模型。"
+  },
+  {
+    "id": "retry",
+    "term": "retry",
+    "termZh": "重试",
+    "partOfSpeech": "verb",
+    "phonetic": "/riˈtraɪ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To try an action again after it did not work.",
+    "chinese": "retry 表示修正位置、选择或步骤后再次尝试。重试前应先看失败原因，重复同一个错误动作不会改善结果。",
+    "example": "Aim at the sensor and retry the scan.",
+    "exampleZh": "瞄准传感器后重试扫描。"
+  },
+  {
+    "id": "review",
+    "term": "review",
+    "termZh": "审核",
+    "partOfSpeech": "verb",
+    "phonetic": "/ˌrivˈju/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To examine something carefully before making a decision.",
+    "chinese": "review 是在批准资料、确认标签或使用模型结果前认真审核。它强调人要检查证据并承担决定责任。",
+    "example": "A doctor reviews the screening result.",
+    "exampleZh": "医生审核筛查结果。"
+  },
+  {
+    "id": "river",
+    "term": "river",
+    "termZh": "河流",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈrɪvɚ/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A natural flow of water moving across land.",
+    "chinese": "河流的流量和水位会随降雨变化，是洪水预测的重要背景。关卡收集的是具体 river flow 数据，不只是看到一条河。",
+    "example": "Heavy rain made the river rise quickly.",
+    "exampleZh": "强降雨让河水快速上涨。"
+  },
+  {
+    "id": "river-flow",
+    "term": "river flow",
+    "termZh": "河流流量",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈrɪvɚ floʊ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The amount of water moving past a point in a river during a certain time.",
+    "chinese": "河流流量表示一段时间内有多少水流过河流中的某个位置。流量突然增大可能意味着洪水风险上升；它与水流速度有关，但不是同一个测量量。",
+    "example": "The model uses river flow to estimate flood risk.",
+    "exampleZh": "模型利用河流流量估计洪水风险。"
+  },
+  {
+    "id": "safe-location",
+    "term": "safe location",
+    "termZh": "安全位置",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/seɪf loʊˈkeɪʃən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A place where an item or person is away from the expected danger.",
+    "chinese": "安全位置取决于洪水预测和摊位类型。普通摊位的安全位置只能在蓝区，高脚摊位还可进入黄色区域。",
+    "example": "Choose a safe location for each stall.",
+    "exampleZh": "为每个摊位选择安全位置。"
+  },
+  {
+    "id": "satellite",
+    "term": "satellite",
+    "termZh": "卫星",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈsætəˌlaɪt/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A machine that moves around Earth and collects or sends information.",
+    "chinese": "卫星从高空观察大片区域，可以收集云层、地面和水体信息。关卡中的 satellite 是设备，satellite imagery 才是它产生的资料。",
+    "example": "The satellite observes a large area at once.",
+    "exampleZh": "卫星一次观察很大的区域。"
+  },
+  {
+    "id": "satellite-imagery",
+    "term": "satellite imagery",
+    "termZh": "卫星影像",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈsætəˌlaɪt ˈɪmɪdʒri/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [
+      "satellite image"
+    ],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Pictures and measurements of Earth collected by satellites.",
+    "chinese": "卫星影像不只是普通照片，也可能包含帮助判断天气、水情和地面状况的测量信息，是洪水预测的关键输入之一。",
+    "example": "Satellite imagery helps us observe a large area at once.",
+    "exampleZh": "卫星影像帮助我们一次观察很大的区域。"
+  },
+  {
+    "id": "scan",
+    "term": "scan",
+    "termZh": "扫描",
+    "partOfSpeech": "verb",
+    "phonetic": "/skæn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To use a device to examine something and create an image or record.",
+    "chinese": "scan 是用设备检查目标并形成图像或记录。Dusky Dunes 要先对准眼睛再扫描；Market Marshes 中的扫描操作也要求玩家瞄准目标。",
+    "example": "Scan the eye after the camera is aligned.",
+    "exampleZh": "相机对准后扫描眼睛。"
+  },
+  {
+    "id": "screening",
+    "term": "screening",
+    "termZh": "筛查",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈskrinɪŋ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ],
+    "simpleEnglish": "Checking many people to find who may have a disease and needs more examination.",
+    "chinese": "筛查从许多人中找出可能有问题、需要进一步检查的人。筛查结果不是最终诊断，AI 在这里主要帮助分流。",
+    "example": "Eye screening can identify people who need specialist review.",
+    "exampleZh": "眼底筛查能找出需要专科医生复核的人。"
+  },
+  {
+    "id": "select",
+    "term": "select",
+    "termZh": "选择",
+    "partOfSpeech": "verb",
+    "phonetic": "/səˈlɛkt/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To choose an item from a group for a particular purpose.",
+    "chinese": "select 是按任务目标选择数据、答案或物件。预测洪水时应选择真正相关的数据，而不是看到数字就全部勾选。",
+    "example": "Select rainfall as input data for the flood model.",
+    "exampleZh": "选择降雨量作为洪水模型的输入数据。"
+  },
+  {
+    "id": "sensitive-data",
+    "term": "sensitive data",
+    "termZh": "敏感数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈsɛnsɪtɪv ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Data that could cause privacy, safety, or other harm if misused.",
+    "chinese": "敏感数据可能包括身份、健康和住址信息。它需要更严格的访问、分享和保管规则。",
+    "example": "Sensitive data should not be shared openly.",
+    "exampleZh": "敏感数据不应被公开分享。"
+  },
+  {
+    "id": "severe-flood",
+    "term": "severe flood",
+    "termZh": "严重洪水",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/səˈvɪr flʌd/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A very serious flood that can cause major danger or damage.",
+    "chinese": "严重洪水对应地图红区，任何摊位都不应放在那里。它描述预期的高危险程度，不只是水看起来很多。",
+    "example": "Move every stall away from the severe flood zone.",
+    "exampleZh": "把所有摊位移出严重洪水区域。"
+  },
+  {
+    "id": "share",
+    "term": "share",
+    "termZh": "分享",
+    "partOfSpeech": "verb",
+    "phonetic": "/ʃɛr/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To give information or access to another person or group.",
+    "chinese": "分享资料前要确认许可、用途和敏感内容是否已处理。技术上能发送不等于有权发送。",
+    "example": "Do not share the record before redaction.",
+    "exampleZh": "遮盖处理前不要分享记录。"
+  },
+  {
+    "id": "sign",
+    "term": "sign",
+    "termZh": "迹象",
+    "partOfSpeech": "noun",
+    "phonetic": "/saɪn/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Something that suggests a condition or event may be present.",
+    "chinese": "眼底图像中的迹象可能提示病变，需要医生进一步判断。发现 sign 不等于已经作出 diagnosis。",
+    "example": "The image shows a possible sign of disease.",
+    "exampleZh": "图像显示一种可能的疾病迹象。"
+  },
+  {
+    "id": "slider",
+    "term": "slider",
+    "termZh": "滑块",
+    "partOfSpeech": "noun",
+    "phonetic": "/sˈlaɪdɚ/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A screen control moved along a line to change or compare a value.",
+    "chinese": "滑块是可以沿轨道拖动的界面控件。洪水关用它逐项比较模型预测与实际发生的情况。",
+    "example": "Move the slider to compare the two results.",
+    "exampleZh": "移动滑块比较两个结果。"
+  },
+  {
+    "id": "snowland",
+    "term": "snowland",
+    "termZh": "雪地区域",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈsnoʊlænd/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A region where snow covers much of the ground.",
+    "chinese": "snowland 是关卡用于表示寒冷多雪环境的类别。把它加入数据覆盖检查，是为了测试模型能否服务不同环境。",
+    "example": "The dataset includes eyes from a snowland region.",
+    "exampleZh": "数据集包含来自雪地区域的眼睛图像。"
+  },
+  {
+    "id": "soil-moisture",
+    "term": "soil moisture",
+    "termZh": "土壤湿度",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/sɔɪl ˈmɔɪstʃɚ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The amount of water held in soil.",
+    "chinese": "土壤湿度表示泥土里已经含有多少水。土壤越湿，通常越难继续吸收雨水，洪水风险可能随之上升。",
+    "example": "Wet soil cannot absorb much more rainfall.",
+    "exampleZh": "潮湿的土壤无法再吸收太多雨水。"
+  },
+  {
+    "id": "sorbet-sales",
+    "term": "sorbet sales",
+    "termZh": "冰沙销量",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌsɔrˈbeɪ seɪlz/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The number or amount of sorbets sold.",
+    "chinese": "冰沙销量是关卡故意设置的干扰数据。它也可以被记录成数字，但不能帮助回答洪水预测问题。",
+    "example": "Sorbet sales are irrelevant to the flood model.",
+    "exampleZh": "冰沙销量与洪水模型无关。"
+  },
+  {
+    "id": "start-quest",
+    "term": "start quest",
+    "termZh": "开始关卡",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/stɑrt kwɛst/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To begin a Quest and its sequence of tasks.",
+    "chinese": "start quest 是开始一段关卡任务。进入后要按照提示收集、检查、训练和测试，而不是只完成一个按钮操作。",
+    "example": "Start the Quest when you are ready to follow the instructions.",
+    "exampleZh": "准备好按提示操作时开始关卡。"
+  },
+  {
+    "id": "submit",
+    "term": "submit",
+    "termZh": "提交",
+    "partOfSpeech": "verb",
+    "phonetic": "/səbˈmɪt/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "To send a completed answer or record for checking.",
+    "chinese": "submit 是把已经完成的选择或资料交给系统检查。提交前要确认隐私处理和必需步骤都已完成。",
+    "example": "Review the profile before you submit it.",
+    "exampleZh": "提交个人资料前先审核。"
+  },
+  {
+    "id": "take-action",
+    "term": "take action",
+    "termZh": "采取行动",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/teɪk ˈækʃən/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To do something practical in response to information or danger.",
+    "chinese": "采取行动表示人根据 AI 输出作出实际安排，例如移动摊位、发出预警或组织救援。只有预测而没有人的决定，问题不会自动解决。",
+    "example": "Use the forecast to take action before the flood.",
+    "exampleZh": "在洪水到来前利用预报采取行动。"
+  },
+  {
+    "id": "tall-stall",
+    "term": "tall stall",
+    "termZh": "高脚摊位",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/tɔl stɔl/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A market stand raised above the ground to reduce damage from shallow water.",
+    "chinese": "高脚摊位底部被架高，轻度积水时商品仍可能保持干燥。它可放在蓝区或黄色区域，但不能进入红区。",
+    "example": "A tall stall can stand in the yellow zone.",
+    "exampleZh": "高脚摊位可以放在黄色区域。"
+  },
+  {
+    "id": "tap",
+    "term": "tap",
+    "termZh": "轻触",
+    "partOfSpeech": "verb",
+    "phonetic": "/tæp/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To touch a screen briefly to choose or open something.",
+    "chinese": "tap 是触屏设备上的轻触操作，作用类似鼠标点击。它只表示输入动作，选择是否正确仍由关卡规则判断。",
+    "example": "Tap the sensor to collect its data.",
+    "exampleZh": "轻触传感器以收集数据。"
+  },
+  {
+    "id": "test",
+    "term": "test",
+    "termZh": "测试",
+    "partOfSpeech": "verb",
+    "phonetic": "/tɛst/",
+    "level": "A1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To check how well something works under chosen conditions.",
+    "chinese": "test 是在设定条件下检查模型或设备的表现。测试与训练不同：测试用来发现问题和衡量表现，不是继续把答案教给模型。",
+    "example": "Test the model on examples it has not seen.",
+    "exampleZh": "用模型没见过的例子测试它。"
+  },
+  {
+    "id": "test-data",
+    "term": "test data",
+    "termZh": "测试数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/tɛst ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Data used to check a model after training, not to teach it.",
+    "chinese": "测试数据用来检查模型学得怎么样，而不是继续教模型。若模型训练时已经看过这些题和答案，测试分数就不能反映它面对新问题的能力。",
+    "example": "Keep the test data separate from the training data.",
+    "exampleZh": "要把测试数据和训练数据分开。"
+  },
+  {
+    "id": "town-gossip",
+    "term": "town gossip",
+    "termZh": "镇上八卦",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/taʊn ˈɡɑsəp/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-DATA",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Informal talk about people and events in a town.",
+    "chinese": "镇上八卦是洪水关的干扰项。它可能有趣，也与镇子有关，但没有可靠测量，不能作为预测洪水的输入数据。",
+    "example": "Town gossip does not measure flood conditions.",
+    "exampleZh": "镇上八卦不能测量洪水条件。"
+  },
+  {
+    "id": "train",
+    "term": "train",
+    "termZh": "训练",
+    "partOfSpeech": "verb",
+    "phonetic": "/treɪn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To help a model learn patterns from examples.",
+    "chinese": "train 表示用许多例子训练模型。它不是给电脑讲一遍规则，而是让模型通过数据调整内部计算；训练后仍要独立测试。",
+    "example": "Train the model with carefully checked examples.",
+    "exampleZh": "用经过认真检查的例子训练模型。"
+  },
+  {
+    "id": "training-data",
+    "term": "training data",
+    "termZh": "训练数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈtreɪnɪŋ ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Examples given to a model so it can learn patterns.",
+    "chinese": "训练数据是模型学习时看到的例子。洪水关使用历史天气与洪水记录，眼睛关使用带有医生标签的视网膜图像。",
+    "example": "Diverse training data helps the model work for more communities.",
+    "exampleZh": "多样的训练数据有助于模型服务更多社区。"
+  },
+  {
+    "id": "transfer-data",
+    "term": "transfer data",
+    "termZh": "传输数据",
+    "partOfSpeech": "verb phrase",
+    "phonetic": "/trænsˈfɝ ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "To move data from one place or device to another.",
+    "chinese": "传输数据是把已收集的资料送到下一个处理位置。传输本身不会改善质量，错误或敏感资料仍要先检查。",
+    "example": "Transfer the selected data to the model.",
+    "exampleZh": "把选中的数据传输给模型。"
+  },
+  {
+    "id": "uncertainty",
+    "term": "uncertainty",
+    "termZh": "不确定性",
+    "partOfSpeech": "noun",
+    "phonetic": "/ənˈsɝtənti/",
+    "level": "B2",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "The state of not knowing exactly what will happen or whether an answer is correct.",
+    "chinese": "不确定性表示预测并非保证。真实天气会变化，眼睛图像也可能难判断，因此结果需要说明限制并保留人工复核。",
+    "example": "The forecast includes uncertainty about the storm.",
+    "exampleZh": "预报中包含对这场暴风雨的不确定性。"
+  },
+  {
+    "id": "underrepresented",
+    "term": "underrepresented",
+    "termZh": "代表不足的",
+    "partOfSpeech": "adjective",
+    "phonetic": "/əndɚˌrɛprɪˈzɛntɪd/",
+    "level": "B2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Included less than needed compared with a group's importance in real use.",
+    "chinese": "某类人群或条件代表不足，表示数据中相关样本太少，无法合理反映真实服务范围。数量不足可能带来系统性偏差。",
+    "example": "One region was underrepresented in the training data.",
+    "exampleZh": "一个地区在训练数据中代表不足。"
+  },
+  {
+    "id": "unseen-data",
+    "term": "unseen data",
+    "termZh": "未见过的数据",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ənˈsin ˈdeɪtə/",
+    "level": "B1",
+    "quests": [
+      "market-marshes",
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "Data that a model did not receive during training.",
+    "chinese": "未见过的数据能检查模型是否学会可推广的规律，而不是记住训练答案。测试资料若泄漏进训练，结果就会失真。",
+    "example": "The model must make predictions on unseen data.",
+    "exampleZh": "模型必须对未见过的数据作出预测。"
+  },
+  {
+    "id": "unusual-value",
+    "term": "unusual value",
+    "termZh": "异常值",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ənˈjuʒwəl ˈvælju/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A value that looks very different from what is reasonable or expected.",
+    "chinese": "异常值看起来不合理或与其他数据相差很大，例如 5011°C。它可能是输入错误，也可能是真实极端情况，所以要先检查再处理。",
+    "example": "Check whether the unusual value is a mistake.",
+    "exampleZh": "检查这个异常值是不是错误。"
+  },
+  {
+    "id": "uv-rating",
+    "term": "UV rating",
+    "termZh": "紫外线强度等级",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˌjuˈvi ˈreɪtɪŋ/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A category showing the strength of ultraviolet radiation in a place.",
+    "chinese": "UV rating 用 low、medium、high、very high 表示环境中的紫外线强度。关卡用它检查眼睛数据覆盖的环境范围。",
+    "example": "The new dataset includes regions with every UV rating.",
+    "exampleZh": "新数据集包含各种紫外线强度等级的地区。"
+  },
+  {
+    "id": "value",
+    "term": "value",
+    "termZh": "数值",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈvælju/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A number or entry stored in a data field.",
+    "chinese": "value 是表格中某个位置记录的数字或内容。判断它是否可用时要同时看单位、字段和合理范围。",
+    "example": "This temperature value is too high to be real.",
+    "exampleZh": "这个温度数值高得不可能是真实的。"
+  },
+  {
+    "id": "vendor",
+    "term": "vendor",
+    "termZh": "摊贩",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈvɛndɚ/",
+    "level": "B1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A person who sells goods, often at a market stall.",
+    "chinese": "摊贩在 Market Marshes 中使用市场摊位。安全布置的目的，是帮助摊贩和商品避开预测洪水区域。",
+    "example": "The vendor moves goods to a tall stall.",
+    "exampleZh": "摊贩把商品移到高脚摊位。"
+  },
+  {
+    "id": "very-high-uv",
+    "term": "very high UV",
+    "termZh": "极高紫外线",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈvɛri haɪ ˌjuˈvi/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A category showing that ultraviolet radiation is extremely strong.",
+    "chinese": "very high UV 是关卡中最高的紫外线强度等级。数据覆盖这种环境有助于检查模型在极端条件下的表现。",
+    "example": "Add eye images from a region with very high UV.",
+    "exampleZh": "加入来自极高紫外线地区的眼睛图像。"
+  },
+  {
+    "id": "vision-loss",
+    "term": "vision loss",
+    "termZh": "视力丧失",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈvɪʒən lɔs/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A partial or complete reduction in the ability to see.",
+    "chinese": "视力丧失可能由多种眼病造成。筛查目的是较早发现风险并安排进一步医疗，不是由 AI 单独宣告结果。",
+    "example": "Early care may prevent some vision loss.",
+    "exampleZh": "早期医疗可能预防部分视力丧失。"
+  },
+  {
+    "id": "volunteer",
+    "term": "volunteer",
+    "termZh": "志愿者",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˌvɑlənˈtɪr/",
+    "level": "A2",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "A person who freely agrees to take part or help without being forced.",
+    "chinese": "志愿者在关卡中提供眼睛扫描和相关资料。自愿参与不表示放弃隐私，数据仍要按同意范围保护和使用。",
+    "example": "Protect each volunteer's personal information.",
+    "exampleZh": "保护每位志愿者的个人信息。"
+  },
+  {
+    "id": "water-level",
+    "term": "water level",
+    "termZh": "水位",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈwɔtɚ ˈlɛvəl/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "The height of the surface of water in a river or other place.",
+    "chinese": "水位上升可能表示河流接近溢出。它与 river flow 有关但不相同，一个表示水面高度，一个表示单位时间内流过某处的水量。",
+    "example": "Heavy rain raised the river's water level.",
+    "exampleZh": "强降雨抬高了河流水位。"
+  },
+  {
+    "id": "watershed",
+    "term": "watershed",
+    "termZh": "流域",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈwɔtɚˌʃɛd/",
+    "level": "B2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P2",
+    "aliases": [],
+    "sources": [
+      "GOOGLE-FLOOD-PAPER"
+    ],
+    "simpleEnglish": "An area of land where water drains into the same river or other body of water.",
+    "chinese": "流域把降雨、支流和地表水连接到同一河流系统。理解流域有助于说明上游降雨为何会影响下游洪水。",
+    "example": "Rain across the watershed flows toward the river.",
+    "exampleZh": "流域内的雨水流向河流。"
+  },
+  {
+    "id": "weather-forecast",
+    "term": "weather forecast",
+    "termZh": "天气预报",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈwɛðɚ ˈfɔrˌkæst/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P1",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ],
+    "simpleEnglish": "A prediction of future weather conditions.",
+    "chinese": "天气预报估计未来降雨和其他天气情况，可成为洪水预报的一部分。两个预报的目标和输出范围不同。",
+    "example": "The weather forecast predicts heavy rain.",
+    "exampleZh": "天气预报预测会有强降雨。"
+  },
+  {
+    "id": "wetland",
+    "term": "wetland",
+    "termZh": "湿地",
+    "partOfSpeech": "noun",
+    "phonetic": "/ˈwɛˌtlænd/",
+    "level": "B1",
+    "quests": [
+      "dusky-dunes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-DD-GAME"
+    ],
+    "simpleEnglish": "Land that is covered or filled with water for much of the time.",
+    "chinese": "湿地是 Dusky Dunes 用来表示不同 habitat 的一种环境。它帮助检查数据多样性，不等于湿地居民一定有某种眼病。",
+    "example": "The dataset includes volunteers from a wetland.",
+    "exampleZh": "数据集包含来自湿地的志愿者。"
+  },
+  {
+    "id": "year",
+    "term": "year",
+    "termZh": "年份",
+    "partOfSpeech": "noun",
+    "phonetic": "/jɪr/",
+    "level": "A1",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "A period of twelve months used to date an event or record.",
+    "chinese": "year 用来标记历史数据发生的年份。关卡中的 8023 年明显不合理，因此需要在训练前检查。",
+    "example": "The year 8023 is an unusual value.",
+    "exampleZh": "8023 年是一个异常值。"
+  },
+  {
+    "id": "yellow-zone",
+    "term": "yellow zone",
+    "termZh": "黄区",
+    "partOfSpeech": "noun phrase",
+    "phonetic": "/ˈjɛloʊ zoʊn/",
+    "level": "A2",
+    "quests": [
+      "market-marshes"
+    ],
+    "priority": "P0",
+    "aliases": [],
+    "sources": [
+      "AIQ-MM-GAME"
+    ],
+    "simpleEnglish": "An area on the Quest map where a mild flood is expected.",
+    "chinese": "黄区表示预计有轻度洪水。高脚摊位可以放在这里，普通摊位不可以；颜色对应行动规则，不只是装饰。",
+    "example": "Place only tall stalls in the yellow zone.",
+    "exampleZh": "黄色区域只能放高脚摊位。"
+  }
+]

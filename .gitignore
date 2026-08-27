@@ -1,0 +1,4 @@
+# cairn init: git_policy=ignore
+cairn/
+
+.DS_Store

@@ -1,0 +1,1944 @@
+[
+  {
+    "terms": [
+      "accountability",
+      "human-oversight"
+    ],
+    "descriptionEn": "Human oversight makes accountability visible by assigning review and responsibility.",
+    "descriptionZh": "人工监督通过明确复核与责任，使责任追究成为可能。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ]
+  },
+  {
+    "terms": [
+      "accuracy",
+      "accuracy-score"
+    ],
+    "descriptionEn": "An accuracy score expresses measured accuracy as a number.",
+    "descriptionZh": "准确率得分用数字表示测得的准确程度。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "accuracy",
+      "correct-result"
+    ],
+    "descriptionEn": "Accuracy summarizes how often results match trusted answers.",
+    "descriptionZh": "准确率概括结果与可信答案一致的频率。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "accuracy",
+      "evaluate"
+    ],
+    "descriptionEn": "Accuracy is one measurement used when people evaluate a model.",
+    "descriptionZh": "准确率是评估模型时使用的一项指标。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "actual-outcome",
+      "expected-outcome"
+    ],
+    "descriptionEn": "The expected outcome is predicted before an event, while the actual outcome records what happened.",
+    "descriptionZh": "预期结果在事件前作出，实际结果记录后来真实发生的情况。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "actual-outcome",
+      "prediction"
+    ],
+    "descriptionEn": "A prediction is evaluated by comparing it with the actual outcome.",
+    "descriptionZh": "预测要与实际结果比较后才能评估。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "address",
+      "identity"
+    ],
+    "descriptionEn": "An address can help identify where a particular person lives.",
+    "descriptionZh": "住址可以帮助识别某个具体的人住在哪里。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "ai-model",
+      "artificial-intelligence"
+    ],
+    "descriptionEn": "An AI model is a trained system used within the wider field of artificial intelligence.",
+    "descriptionZh": "AI 模型是人工智能领域中经过训练、用于完成任务的系统。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "ai-model",
+      "input-data"
+    ],
+    "descriptionEn": "Input data is the information an AI model receives to learn or produce a result.",
+    "descriptionZh": "输入数据是 AI 模型用来学习或产生结果的资料。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "ai-model",
+      "model-training"
+    ],
+    "descriptionEn": "Model training is the process that teaches an AI model from examples.",
+    "descriptionZh": "模型训练是让 AI 模型从例子中学习的过程。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "ai-model",
+      "prediction"
+    ],
+    "descriptionEn": "An AI model can turn input patterns into a prediction for a defined task.",
+    "descriptionZh": "AI 模型可以把输入中的规律转化为特定任务的预测。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "aim",
+      "scan"
+    ],
+    "descriptionEn": "Aiming places the scanner on its target before scanning begins.",
+    "descriptionZh": "瞄准会在扫描开始前把设备对准目标。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "alert",
+      "early-warning"
+    ],
+    "descriptionEn": "An alert is a message used to deliver an early warning.",
+    "descriptionZh": "警报是传递预警的一种消息形式。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ]
+  },
+  {
+    "terms": [
+      "align",
+      "image-quality"
+    ],
+    "descriptionEn": "Correct alignment helps produce usable image quality.",
+    "descriptionZh": "正确对准有助于获得可用的图像质量。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "approve",
+      "deny"
+    ],
+    "descriptionEn": "Approval accepts a compliant record, while denial rejects one that still breaks the rules.",
+    "descriptionZh": "批准会接受合规记录，拒绝会拦下仍不符合规则的记录。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "balanced-dataset",
+      "representative-data"
+    ],
+    "descriptionEn": "A balanced dataset aims to give suitable coverage to the groups needed for representation.",
+    "descriptionZh": "均衡数据集力求为代表真实使用所需的群体提供合适覆盖。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "bias",
+      "dataset-bias"
+    ],
+    "descriptionEn": "Dataset bias is bias caused by uneven or unsuitable representation in a dataset.",
+    "descriptionZh": "数据集偏差是由数据集代表不均衡或不合适造成的偏差。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "blue-zone",
+      "no-flood-expected"
+    ],
+    "descriptionEn": "The blue zone represents the forecast message that no flood is expected.",
+    "descriptionZh": "蓝区表示预计无洪水的预报信息。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "calculation",
+      "prediction"
+    ],
+    "descriptionEn": "A model uses calculations on input data to produce a prediction.",
+    "descriptionZh": "模型对输入数据进行计算后产生预测。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "camera",
+      "eye-scan"
+    ],
+    "descriptionEn": "The camera captures the image during an eye scan.",
+    "descriptionZh": "相机在眼睛扫描过程中拍摄图像。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "check",
+      "data-quality"
+    ],
+    "descriptionEn": "Checking values, sources, and fields is necessary for judging data quality.",
+    "descriptionZh": "检查数值、来源和字段是判断数据质量的必要步骤。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "classify",
+      "retinal-image"
+    ],
+    "descriptionEn": "A model can classify a retinal image into a screening category.",
+    "descriptionZh": "模型可以把视网膜图像分类到某个筛查类别中。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "click",
+      "tap"
+    ],
+    "descriptionEn": "Click is the mouse action corresponding to a tap on a touch screen.",
+    "descriptionZh": "click 是鼠标操作，对应触屏上的 tap。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "coastal-region",
+      "habitat"
+    ],
+    "descriptionEn": "A coastal region is one habitat category used to expand data coverage.",
+    "descriptionZh": "沿海地区是用于扩大数据覆盖的一类栖息环境。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "collect",
+      "collect-data"
+    ],
+    "descriptionEn": "Collect describes the action, while collect data names its information-gathering purpose.",
+    "descriptionZh": "collect 描述收集动作，collect data 强调为任务收集资料。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "collect-data",
+      "data-selection"
+    ],
+    "descriptionEn": "Collected data still needs selection before it becomes model input.",
+    "descriptionZh": "收集到的数据仍需经过选择，才能成为模型输入。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "combination",
+      "pattern"
+    ],
+    "descriptionEn": "A pattern may appear when a combination of conditions repeatedly occurs with an outcome.",
+    "descriptionZh": "多种条件的组合反复与某个结果一起出现时，可能形成规律。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "community",
+      "generalize"
+    ],
+    "descriptionEn": "Testing in another community checks whether a model can generalize beyond the place where it was first tested.",
+    "descriptionZh": "在另一个社区测试，可以检查模型能否推广到最初测试地点以外。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "compare",
+      "evaluate"
+    ],
+    "descriptionEn": "To evaluate a model, people compare its results with trusted answers and conditions.",
+    "descriptionZh": "评估模型时，要把结果与可信答案和条件进行比较。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "compare",
+      "slider"
+    ],
+    "descriptionEn": "The slider helps compare model predictions with actual outcomes.",
+    "descriptionZh": "滑块帮助比较模型预测与实际结果。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "complete",
+      "quest-report"
+    ],
+    "descriptionEn": "The Quest report summarizes the steps completed during the Quest.",
+    "descriptionZh": "关卡报告总结关卡中已经完成的步骤。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "condition",
+      "pattern"
+    ],
+    "descriptionEn": "A pattern connects conditions that repeatedly appear with an outcome.",
+    "descriptionZh": "规律把反复与结果一起出现的条件连接起来。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "confidential-information",
+      "sensitive-data"
+    ],
+    "descriptionEn": "Confidential information is sensitive data that must be restricted to authorized use.",
+    "descriptionZh": "保密信息是必须限制在授权范围内使用的敏感数据。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "confirm",
+      "submit"
+    ],
+    "descriptionEn": "Confirming a checked choice makes it ready to submit.",
+    "descriptionZh": "检查后确认选择，才能把它提交给系统。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "consensus",
+      "disagreement"
+    ],
+    "descriptionEn": "Discussion can turn disagreement into consensus about a difficult label.",
+    "descriptionZh": "讨论可以把对困难标签的意见分歧转化为共识。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "consensus",
+      "discuss"
+    ],
+    "descriptionEn": "Discussing evidence and disagreement can help a group reach consensus.",
+    "descriptionZh": "讨论证据与分歧可以帮助团队形成共识。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "consent",
+      "permission"
+    ],
+    "descriptionEn": "Consent is a person's informed permission for a specific use of their data.",
+    "descriptionZh": "同意是当事人对特定数据用途作出的知情许可。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "consent",
+      "volunteer"
+    ],
+    "descriptionEn": "A volunteer's consent governs how their data may be used.",
+    "descriptionZh": "志愿者的同意决定其资料可以如何使用。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "continue",
+      "proceed"
+    ],
+    "descriptionEn": "Continue and proceed both move the Quest to its next ready step.",
+    "descriptionZh": "continue 与 proceed 都表示在当前步骤就绪后进入下一步。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "continue",
+      "start-quest"
+    ],
+    "descriptionEn": "Start Quest begins the workflow, while continue advances through later steps.",
+    "descriptionZh": "start quest 开始流程，continue 推进后续步骤。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "correct-prediction",
+      "prediction"
+    ],
+    "descriptionEn": "A prediction is correct when it matches the actual outcome.",
+    "descriptionZh": "预测与实际结果一致时就是正确预测。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "correct-result",
+      "incorrect-result"
+    ],
+    "descriptionEn": "Correct and incorrect results are separated by comparison with a trusted answer.",
+    "descriptionZh": "正确与错误结果通过和可信答案比较来区分。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "coverage",
+      "representative-data"
+    ],
+    "descriptionEn": "Representative data requires adequate coverage of the people and conditions in real use.",
+    "descriptionZh": "有代表性的数据需要充分覆盖真实使用中的人群和条件。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "damage",
+      "severe-flood"
+    ],
+    "descriptionEn": "A severe flood can cause greater damage than a mild flood.",
+    "descriptionZh": "严重洪水可能比轻度洪水造成更大损害。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data",
+      "dataset"
+    ],
+    "descriptionEn": "A dataset is an organized collection of data.",
+    "descriptionZh": "数据集是经过组织的一组数据。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-cleaning",
+      "data-quality"
+    ],
+    "descriptionEn": "Data cleaning improves one part of data quality by handling obvious problems.",
+    "descriptionZh": "数据清洗通过处理明显问题改善数据质量的一部分。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-cleaning",
+      "missing-value"
+    ],
+    "descriptionEn": "Data cleaning finds and handles missing values before training.",
+    "descriptionZh": "数据清洗会在训练前找出并处理缺失值。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-cleaning",
+      "unusual-value"
+    ],
+    "descriptionEn": "Data cleaning checks unusual values before they enter model training.",
+    "descriptionZh": "数据清洗会在异常值进入模型训练前进行检查。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-gap",
+      "underrepresented"
+    ],
+    "descriptionEn": "A data gap identifies a group or condition that is underrepresented or missing.",
+    "descriptionZh": "数据缺口指出代表不足或缺失的人群与条件。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-label",
+      "grader"
+    ],
+    "descriptionEn": "A grader examines an example and assigns a data label.",
+    "descriptionZh": "标注者检查例子并给出数据标签。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ]
+  },
+  {
+    "terms": [
+      "data-label",
+      "label"
+    ],
+    "descriptionEn": "A data label is the trusted answer attached to a data example.",
+    "descriptionZh": "数据标签是附在数据例子旁的可信答案。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-label",
+      "label-an-image"
+    ],
+    "descriptionEn": "Labeling an image creates the data label attached to that image.",
+    "descriptionZh": "给图像加标签会产生附在该图像上的数据标签。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-point",
+      "dataset"
+    ],
+    "descriptionEn": "A dataset contains individual data points or records.",
+    "descriptionZh": "数据集由单个数据点或记录组成。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-privacy",
+      "protect-privacy"
+    ],
+    "descriptionEn": "Data privacy rules guide the actions used to protect privacy.",
+    "descriptionZh": "数据隐私规则指导保护隐私的具体行动。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-privacy",
+      "share"
+    ],
+    "descriptionEn": "Data privacy rules control when and how personal data may be shared.",
+    "descriptionZh": "数据隐私规则控制个人数据何时以及如何分享。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-quality",
+      "data-source"
+    ],
+    "descriptionEn": "Knowing a data source helps people judge data quality and possible limitations.",
+    "descriptionZh": "了解数据来源有助于判断数据质量和可能的局限。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-quality",
+      "reliable"
+    ],
+    "descriptionEn": "Reliable results depend on data quality as well as model testing.",
+    "descriptionZh": "可靠结果既依赖数据质量，也依赖模型测试。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-record",
+      "dataset"
+    ],
+    "descriptionEn": "A data record is one structured item inside a dataset.",
+    "descriptionZh": "数据记录是数据集中的一个结构化项目。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-selection",
+      "irrelevant-data"
+    ],
+    "descriptionEn": "Data selection excludes irrelevant data that does not help the task.",
+    "descriptionZh": "数据选择会排除无法帮助当前任务的无关数据。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "data-selection",
+      "relevant-data"
+    ],
+    "descriptionEn": "Data selection keeps relevant data that helps answer the task.",
+    "descriptionZh": "数据选择会保留能帮助回答任务的相关数据。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "dataset-bias",
+      "underrepresented"
+    ],
+    "descriptionEn": "Dataset bias can arise when an important group is underrepresented.",
+    "descriptionZh": "重要群体代表不足时可能产生数据集偏差。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "decision",
+      "human-decision"
+    ],
+    "descriptionEn": "A human decision is a decision made by a person who considers context and responsibility.",
+    "descriptionZh": "人的决定是由人结合情境和责任作出的决定。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "decision-making",
+      "human-judgment"
+    ],
+    "descriptionEn": "Human judgment guides decision-making when people interpret model output and risk.",
+    "descriptionZh": "人在解释模型输出和风险时，用人的判断指导决策过程。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "deselect",
+      "select"
+    ],
+    "descriptionEn": "Selecting adds an item to a choice, while deselecting removes it.",
+    "descriptionZh": "选择会把项目加入当前选择，取消选择则把它移除。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "desert",
+      "habitat"
+    ],
+    "descriptionEn": "Desert is one habitat category represented in the eye dataset.",
+    "descriptionZh": "沙漠是眼睛数据集中需要代表的一类栖息环境。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "detection",
+      "screening"
+    ],
+    "descriptionEn": "Screening supports detection of possible disease signs in people who need further examination.",
+    "descriptionZh": "筛查帮助在需要进一步检查的人群中发现可能的疾病迹象。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ]
+  },
+  {
+    "terms": [
+      "detection",
+      "sign"
+    ],
+    "descriptionEn": "Detection finds a sign that may indicate disease or another condition.",
+    "descriptionZh": "检测会发现可能提示疾病或其他情况的迹象。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "diabetes",
+      "diabetic-retinopathy"
+    ],
+    "descriptionEn": "Diabetic retinopathy is retinal damage linked to diabetes.",
+    "descriptionZh": "糖尿病视网膜病变是与糖尿病有关的视网膜损伤。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ]
+  },
+  {
+    "terms": [
+      "diabetic-retinopathy",
+      "vision-loss"
+    ],
+    "descriptionEn": "Diabetic retinopathy can damage the retina and lead to vision loss.",
+    "descriptionZh": "糖尿病视网膜病变会损伤视网膜并导致视力丧失。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ]
+  },
+  {
+    "terms": [
+      "diagnosis",
+      "doctor"
+    ],
+    "descriptionEn": "A doctor combines evidence and clinical responsibility to make a diagnosis.",
+    "descriptionZh": "医生综合证据并承担临床责任来作出诊断。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "diagnosis",
+      "screening"
+    ],
+    "descriptionEn": "Screening finds possible risk, while diagnosis is a medical decision about the condition.",
+    "descriptionZh": "筛查发现可能风险，诊断则是对病情作出的医学决定。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "disagreement",
+      "majority-decision"
+    ],
+    "descriptionEn": "A majority decision is one way to handle disagreement among several labels.",
+    "descriptionZh": "多数决定是处理多个标签意见分歧的一种方式。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "disease",
+      "sign"
+    ],
+    "descriptionEn": "A sign may suggest that a disease is present but does not complete a diagnosis.",
+    "descriptionZh": "迹象可能提示疾病存在，但不能完成诊断。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "distractor",
+      "irrelevant-data"
+    ],
+    "descriptionEn": "A distractor is an irrelevant option included to test data selection.",
+    "descriptionZh": "干扰项是用来检验数据选择的无关选项。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "diverse-data",
+      "diversity"
+    ],
+    "descriptionEn": "Diverse data is the practical result of including meaningful diversity.",
+    "descriptionZh": "多样化数据是纳入有意义多样性的实际结果。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "diverse-data",
+      "representative-data"
+    ],
+    "descriptionEn": "Diverse data supports representation, while representative data must match real service needs.",
+    "descriptionZh": "多样化数据有助于覆盖差异，有代表性的数据还必须匹配真实服务需求。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "drag",
+      "drop"
+    ],
+    "descriptionEn": "Dragging moves an item while dropping releases it at the chosen location.",
+    "descriptionZh": "拖动会移动物件，放下则在选定位置松开物件。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "dusky-dunes",
+      "privacy"
+    ],
+    "descriptionEn": "Dusky Dunes begins its AI workflow by protecting volunteer privacy.",
+    "descriptionZh": "Dusky Dunes 从保护志愿者隐私开始其 AI 工作流程。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "early-detection",
+      "screening"
+    ],
+    "descriptionEn": "Screening supports early detection by finding possible problems before symptoms become severe.",
+    "descriptionZh": "筛查通过及早发现可能问题来支持早期发现。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ]
+  },
+  {
+    "terms": [
+      "early-warning",
+      "flood-forecast"
+    ],
+    "descriptionEn": "A flood forecast can become an early warning that gives people time to prepare.",
+    "descriptionZh": "洪水预报可以转化为预警，给人们留下准备时间。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ]
+  },
+  {
+    "terms": [
+      "early-warning",
+      "lead-time"
+    ],
+    "descriptionEn": "Lead time measures how much preparation time an early warning provides.",
+    "descriptionZh": "提前量衡量预警为准备工作提供了多少时间。",
+    "sources": [
+      "GOOGLE-FLOOD-PAPER"
+    ]
+  },
+  {
+    "terms": [
+      "elevation",
+      "flood-risk"
+    ],
+    "descriptionEn": "Elevation helps explain why lower locations may face greater flood risk.",
+    "descriptionZh": "海拔有助于解释为什么较低位置可能面对更高洪水风险。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA"
+    ]
+  },
+  {
+    "terms": [
+      "error",
+      "unusual-value"
+    ],
+    "descriptionEn": "An unusual value may reveal a data error, but it must be checked first.",
+    "descriptionZh": "异常值可能暴露数据错误，但需要先检查。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "evaluate",
+      "test"
+    ],
+    "descriptionEn": "Testing produces evidence used to evaluate model performance.",
+    "descriptionZh": "测试产生用于评估模型表现的证据。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "evaluate",
+      "test-data"
+    ],
+    "descriptionEn": "Test data provides the evidence used to evaluate a trained model.",
+    "descriptionZh": "测试数据提供评估训练后模型所需的证据。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye",
+      "pupil"
+    ],
+    "descriptionEn": "The pupil is the opening at the center of the visible front of the eye.",
+    "descriptionZh": "瞳孔是眼睛可见前部中央的开口。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye",
+      "retina"
+    ],
+    "descriptionEn": "The retina is the light-sensitive layer at the back of the eye.",
+    "descriptionZh": "视网膜是眼球后部感受光线的一层组织。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye-scan",
+      "locate-the-eye"
+    ],
+    "descriptionEn": "Locating the eye is the first positioning step of an eye scan.",
+    "descriptionZh": "定位眼睛是眼睛扫描的第一项定位步骤。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye-scan",
+      "press-space"
+    ],
+    "descriptionEn": "Pressing Space starts the scan after the eye is located and aligned.",
+    "descriptionZh": "定位并对准眼睛后，按空格键开始扫描。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye-scan",
+      "retinal-image"
+    ],
+    "descriptionEn": "An eye scan produces the retinal image used for screening.",
+    "descriptionZh": "眼睛扫描产生用于筛查的视网膜图像。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye-scan",
+      "retry"
+    ],
+    "descriptionEn": "An eye scan is retried after alignment or image-quality problems are corrected.",
+    "descriptionZh": "修正对准或图像质量问题后，可以重试眼睛扫描。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "eye-scan",
+      "scan"
+    ],
+    "descriptionEn": "Scan names the action used to perform an eye scan.",
+    "descriptionZh": "scan 表示执行眼睛扫描的动作。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "fairness",
+      "model-performance"
+    ],
+    "descriptionEn": "Fairness checks whether model performance is acceptable across different groups.",
+    "descriptionZh": "公平性检查模型在不同群体中的表现是否都可接受。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "feedback",
+      "improvement"
+    ],
+    "descriptionEn": "Feedback identifies specific problems that can guide improvement.",
+    "descriptionZh": "反馈指出具体问题，从而指导改进。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "field-condition",
+      "field-test"
+    ],
+    "descriptionEn": "A field test exposes a model to the field conditions found in real use.",
+    "descriptionZh": "实地测试让模型面对真实使用中的实地条件。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "field-condition",
+      "local-condition"
+    ],
+    "descriptionEn": "A local condition becomes a field condition when it affects real use at a site.",
+    "descriptionZh": "当地条件在影响现场真实使用时，就是一种实地条件。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "field-test",
+      "lab-test"
+    ],
+    "descriptionEn": "A lab test uses controlled conditions, while a field test checks real-use conditions.",
+    "descriptionZh": "实验室测试使用受控条件，实地测试检查真实使用条件。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "flood",
+      "river-flow"
+    ],
+    "descriptionEn": "High river flow can contribute to a river flooding nearby land.",
+    "descriptionZh": "较大的河流流量可能导致河水淹没附近土地。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "flood-forecast",
+      "flood-risk"
+    ],
+    "descriptionEn": "A flood forecast communicates where and when flood risk may rise.",
+    "descriptionZh": "洪水预报传达洪水风险可能在何时何地上升。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "flood-forecast",
+      "weather-forecast"
+    ],
+    "descriptionEn": "A weather forecast supplies future weather information that can support a flood forecast.",
+    "descriptionZh": "天气预报提供未来天气信息，可为洪水预报提供支持。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ]
+  },
+  {
+    "terms": [
+      "flood-prone",
+      "flood-risk"
+    ],
+    "descriptionEn": "A flood-prone place has conditions that give it repeated flood risk.",
+    "descriptionZh": "易发生洪水的地点具有反复出现洪水风险的条件。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "focus",
+      "image-quality"
+    ],
+    "descriptionEn": "Focusing the camera improves the clarity part of image quality.",
+    "descriptionZh": "相机对焦会改善图像质量中的清晰度。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "forecast",
+      "prediction"
+    ],
+    "descriptionEn": "A forecast is a prediction about future conditions, often weather or floods.",
+    "descriptionZh": "forecast 是对未来情况的预测，常用于天气或洪水。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "forecast",
+      "weather-forecast"
+    ],
+    "descriptionEn": "Forecast is the action used to produce a weather forecast.",
+    "descriptionZh": "forecast 是产生天气预报的预测动作。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "forest",
+      "map-board"
+    ],
+    "descriptionEn": "The map board is one data object found in the forest scene.",
+    "descriptionZh": "地图板是森林场景中可收集的数据物件之一。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "full-name",
+      "identity"
+    ],
+    "descriptionEn": "A full name can directly reveal a person's identity.",
+    "descriptionZh": "全名可以直接揭示一个人的身份。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "generalize",
+      "unseen-data"
+    ],
+    "descriptionEn": "Performance on unseen data shows whether a model can generalize beyond its training examples.",
+    "descriptionZh": "模型在未见数据上的表现能说明它是否可推广到训练例子之外。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "geography",
+      "region"
+    ],
+    "descriptionEn": "Geography describes the location and physical differences among regions.",
+    "descriptionZh": "地理条件描述不同地区的位置与自然差异。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "grade",
+      "grader"
+    ],
+    "descriptionEn": "A grader performs the act of grading an image.",
+    "descriptionZh": "标注者执行对图像评级的动作。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ]
+  },
+  {
+    "terms": [
+      "habitat",
+      "region"
+    ],
+    "descriptionEn": "Regions in the Quest are described partly by habitat and environmental conditions.",
+    "descriptionZh": "关卡中的地区部分通过栖息环境和环境条件来描述。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "habitat",
+      "snowland"
+    ],
+    "descriptionEn": "Snowland is one habitat category represented in the eye dataset.",
+    "descriptionZh": "雪地区域是眼睛数据集中需要代表的一类栖息环境。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "habitat",
+      "wetland"
+    ],
+    "descriptionEn": "Wetland is one habitat category represented in the eye dataset.",
+    "descriptionZh": "湿地是眼睛数据集中需要代表的一类栖息环境。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "hide",
+      "redact"
+    ],
+    "descriptionEn": "Redaction hides selected sensitive details while keeping the usable parts of a record.",
+    "descriptionZh": "遮盖处理会隐藏选定的敏感信息，同时保留记录中可用的部分。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "high-ground",
+      "safe-location"
+    ],
+    "descriptionEn": "High ground may provide a safer location when flood water covers lower land.",
+    "descriptionZh": "洪水淹没低地时，高地可能提供更安全的位置。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "high-uv",
+      "uv-rating"
+    ],
+    "descriptionEn": "High UV is one level in the UV rating categories.",
+    "descriptionZh": "高紫外线是紫外线强度等级中的一级。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "historical-data",
+      "training-data"
+    ],
+    "descriptionEn": "Historical data can become training data when past events are used to teach a model.",
+    "descriptionZh": "过去事件用于教模型时，历史数据就成为训练数据。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "human-decision",
+      "model-output"
+    ],
+    "descriptionEn": "Model output can inform a human decision but does not replace it.",
+    "descriptionZh": "模型输出可以为人的决定提供信息，但不能代替人的决定。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "human-judgment",
+      "human-oversight"
+    ],
+    "descriptionEn": "Human oversight creates the checks and responsibility that support human judgment.",
+    "descriptionZh": "人工监督提供检查和责任机制，支持人的判断。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "human-oversight",
+      "responsible-ai"
+    ],
+    "descriptionEn": "Human oversight is a core practice for responsible AI.",
+    "descriptionZh": "人工监督是负责任使用 AI 的核心做法。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "identify",
+      "identity"
+    ],
+    "descriptionEn": "Identifying personal information means finding details that can reveal identity.",
+    "descriptionZh": "识别个人信息就是找出可能揭示身份的内容。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "identity",
+      "photo"
+    ],
+    "descriptionEn": "A photo can reveal a person's identity through their appearance.",
+    "descriptionZh": "照片可以通过外貌揭示一个人的身份。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "improvement",
+      "retrain"
+    ],
+    "descriptionEn": "A model is retrained after data or labels are improved to address a known problem.",
+    "descriptionZh": "数据或标签改进后，模型会重新训练以解决已知问题。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "inches",
+      "rainfall"
+    ],
+    "descriptionEn": "Rainfall measurements in the table use inches as a unit.",
+    "descriptionZh": "表格中的降雨量使用英寸作为单位。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "incorrect-prediction",
+      "prediction"
+    ],
+    "descriptionEn": "An incorrect prediction does not match what actually happened.",
+    "descriptionZh": "错误预测与实际发生的情况不一致。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "input-data",
+      "output"
+    ],
+    "descriptionEn": "A system processes input data and produces output.",
+    "descriptionZh": "系统处理输入数据并产生输出。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "input-data",
+      "transfer-data"
+    ],
+    "descriptionEn": "Transferring data moves selected input data into the model workflow.",
+    "descriptionZh": "传输数据会把选定的输入数据送入模型流程。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "keep",
+      "remove"
+    ],
+    "descriptionEn": "Data cleaning keeps usable values and removes values that cannot be corrected or trusted.",
+    "descriptionZh": "数据清洗会保留可用数值，并移除无法修正或信任的数值。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "learn",
+      "model-training"
+    ],
+    "descriptionEn": "During model training, a model learns patterns from examples.",
+    "descriptionZh": "在模型训练中，模型会从许多例子里学习规律。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "limitation",
+      "reliable"
+    ],
+    "descriptionEn": "Understanding a model's limitations helps people judge whether its results are reliable.",
+    "descriptionZh": "了解模型的局限，才能判断它的结果是否可靠。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ]
+  },
+  {
+    "terms": [
+      "location",
+      "map"
+    ],
+    "descriptionEn": "A map shows the location of places, objects, and risk zones.",
+    "descriptionZh": "地图显示地点、物件和风险区域的位置。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "low-uv",
+      "uv-rating"
+    ],
+    "descriptionEn": "Low UV is one level in the UV rating categories.",
+    "descriptionZh": "低紫外线是紫外线强度等级中的一级。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "machine-learning",
+      "model-training"
+    ],
+    "descriptionEn": "Model training is the practical process through which a machine-learning model learns from data.",
+    "descriptionZh": "模型训练是机器学习模型从数据中学习的实际过程。",
+    "sources": [
+      "AIQ-ABOUT"
+    ]
+  },
+  {
+    "terms": [
+      "map",
+      "safe-location"
+    ],
+    "descriptionEn": "The map shows risk zones used to choose a safe location.",
+    "descriptionZh": "地图显示用于选择安全位置的风险区域。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "market",
+      "market-marsh"
+    ],
+    "descriptionEn": "Market Marsh is the Quest setting built around protecting a flood-prone market.",
+    "descriptionZh": "Market Marshes 是围绕保护易受洪水影响的市场展开的关卡场景。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "market",
+      "vendor"
+    ],
+    "descriptionEn": "A vendor sells goods in the market using a stall.",
+    "descriptionZh": "摊贩在市场中通过摊位售卖商品。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "market-stall",
+      "normal-stall"
+    ],
+    "descriptionEn": "A normal stall is one kind of market stall placed close to the ground.",
+    "descriptionZh": "普通摊位是贴近地面的一类市场摊位。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "market-stall",
+      "tall-stall"
+    ],
+    "descriptionEn": "A tall stall is a raised kind of market stall that tolerates shallow water better.",
+    "descriptionZh": "高脚摊位是一类架高的市场摊位，更能应对浅水。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "market-stall",
+      "vendor"
+    ],
+    "descriptionEn": "A vendor uses a market stall to sell goods.",
+    "descriptionZh": "摊贩使用市场摊位售卖商品。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "measurement",
+      "value"
+    ],
+    "descriptionEn": "A measurement is stored as a value together with its meaning and unit.",
+    "descriptionZh": "测量结果以数值保存，并要配合含义和单位理解。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "medium-uv",
+      "uv-rating"
+    ],
+    "descriptionEn": "Medium UV is one level in the UV rating categories.",
+    "descriptionZh": "中等紫外线是紫外线强度等级中的一级。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "mild-flood",
+      "mild-flood-expected"
+    ],
+    "descriptionEn": "Mild flood expected is the forecast message for a possible mild flood.",
+    "descriptionZh": "预计有轻度洪水是对可能发生轻度洪水的预报提示。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "mild-flood-expected",
+      "yellow-zone"
+    ],
+    "descriptionEn": "The yellow zone represents the forecast that a mild flood is expected.",
+    "descriptionZh": "黄区表示预计有轻度洪水的预报。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "model-output",
+      "output"
+    ],
+    "descriptionEn": "Model output is the result produced specifically by a model.",
+    "descriptionZh": "模型输出是模型产生的一类具体结果。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "model-output",
+      "prediction"
+    ],
+    "descriptionEn": "A prediction is one kind of model output for a defined task.",
+    "descriptionZh": "预测是模型针对明确任务产生的一类输出。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "model-performance",
+      "reliable"
+    ],
+    "descriptionEn": "A model is reliable only when its performance remains acceptable under the conditions where people use it.",
+    "descriptionZh": "模型只有在真实使用条件下仍保持可接受表现，才算可靠。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-REALWORLD"
+    ]
+  },
+  {
+    "terms": [
+      "model-training",
+      "pattern"
+    ],
+    "descriptionEn": "During model training, a model learns patterns that appear across examples.",
+    "descriptionZh": "在模型训练中，模型会学习许多例子中反复出现的规律。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "model-training",
+      "train"
+    ],
+    "descriptionEn": "Train names the action performed during model training.",
+    "descriptionZh": "train 表示模型训练过程中执行的训练动作。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "model-training",
+      "training-data"
+    ],
+    "descriptionEn": "Training data provides the examples used during model training.",
+    "descriptionZh": "训练数据为模型训练提供学习例子。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "month",
+      "year"
+    ],
+    "descriptionEn": "Month and year together place a historical record in time.",
+    "descriptionZh": "月份和年份一起标明历史记录发生的时间。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "move",
+      "place"
+    ],
+    "descriptionEn": "Moving changes an item's position, while placing selects its final position.",
+    "descriptionZh": "移动会改变物件位置，放置则确定最终位置。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "normal-stall",
+      "safe-location"
+    ],
+    "descriptionEn": "A normal stall has a safe location only where no flood is expected.",
+    "descriptionZh": "普通摊位只有在预计无洪水的区域才有安全位置。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "pattern",
+      "prediction"
+    ],
+    "descriptionEn": "A model uses learned patterns when it makes a prediction about new input.",
+    "descriptionZh": "模型会利用学到的规律，对新的输入作出预测。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "personal-information",
+      "privacy"
+    ],
+    "descriptionEn": "Protecting privacy requires identifying and controlling personal information.",
+    "descriptionZh": "保护隐私需要识别并控制个人信息。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "personal-information",
+      "redact"
+    ],
+    "descriptionEn": "Redaction protects personal information by hiding sensitive parts before use.",
+    "descriptionZh": "遮盖处理会在使用前隐藏敏感部分，从而保护个人信息。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "positive-impact",
+      "take-action"
+    ],
+    "descriptionEn": "A forecast creates positive impact only when people use it to take action.",
+    "descriptionZh": "只有人们利用预报采取行动，它才能产生积极影响。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "prediction",
+      "uncertainty"
+    ],
+    "descriptionEn": "Every prediction has uncertainty because it may not match the future or trusted answer.",
+    "descriptionZh": "每个预测都有不确定性，因为它可能与未来或可信答案不一致。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "prepare",
+      "take-action"
+    ],
+    "descriptionEn": "Preparation is one form of taking action before a predicted danger.",
+    "descriptionZh": "准备工作是在预测危险到来前采取行动的一种形式。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "profile",
+      "review"
+    ],
+    "descriptionEn": "A profile must be reviewed for personal information before approval.",
+    "descriptionZh": "个人资料在批准前必须审核其中的个人信息。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "rain-gauge",
+      "rainfall"
+    ],
+    "descriptionEn": "A rain gauge measures rainfall.",
+    "descriptionZh": "雨量计用于测量降雨量。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA"
+    ]
+  },
+  {
+    "terms": [
+      "rainfall",
+      "river-flow"
+    ],
+    "descriptionEn": "Rainfall can increase river flow and change flood risk.",
+    "descriptionZh": "降雨会增加河流流量并改变洪水风险。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "rainfall",
+      "soil-moisture"
+    ],
+    "descriptionEn": "Rainfall adds water to soil, while soil moisture shows how wet it already is.",
+    "descriptionZh": "降雨向土壤增加水分，土壤湿度则表示土壤已经有多湿。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "red-zone",
+      "severe-flood"
+    ],
+    "descriptionEn": "The red zone represents a forecast of severe flooding.",
+    "descriptionZh": "红区表示预计会有严重洪水。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "relevant-data",
+      "sorbet-sales"
+    ],
+    "descriptionEn": "Sorbet sales contrasts with relevant flood data because it does not measure flood conditions.",
+    "descriptionZh": "冰沙销量与相关洪水数据形成对比，因为它不能测量洪水条件。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA"
+    ]
+  },
+  {
+    "terms": [
+      "relevant-data",
+      "town-gossip"
+    ],
+    "descriptionEn": "Town gossip contrasts with relevant measured data because it is not flood evidence.",
+    "descriptionZh": "镇上八卦与相关测量数据形成对比，因为它不是洪水证据。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA"
+    ]
+  },
+  {
+    "terms": [
+      "retina",
+      "retinal-image"
+    ],
+    "descriptionEn": "A retinal image is a picture of the retina at the back of the eye.",
+    "descriptionZh": "视网膜图像是眼球后部视网膜的照片。",
+    "sources": [
+      "AIQ-DD-GAME",
+      "GOOGLE-DR-2016"
+    ]
+  },
+  {
+    "terms": [
+      "river",
+      "watershed"
+    ],
+    "descriptionEn": "A watershed drains rainfall and runoff toward the same river system.",
+    "descriptionZh": "流域把降雨和地表径流汇向同一河流系统。",
+    "sources": [
+      "GOOGLE-FLOOD-PAPER"
+    ]
+  },
+  {
+    "terms": [
+      "river-flow",
+      "water-level"
+    ],
+    "descriptionEn": "River flow describes moving water, while water level describes its height.",
+    "descriptionZh": "河流流量描述流动的水，水位描述水面的高度。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "GOOGLE-FLOOD-BLOG"
+    ]
+  },
+  {
+    "terms": [
+      "satellite",
+      "satellite-imagery"
+    ],
+    "descriptionEn": "A satellite collects the observations used to create satellite imagery.",
+    "descriptionZh": "卫星收集用于形成卫星影像的观测资料。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-MM-DATA"
+    ]
+  },
+  {
+    "terms": [
+      "tall-stall",
+      "yellow-zone"
+    ],
+    "descriptionEn": "A tall stall may be placed in the yellow zone because it is raised above shallow water.",
+    "descriptionZh": "高脚摊位因架高而可以放在黄色轻度洪水区。",
+    "sources": [
+      "AIQ-MM-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "test-data",
+      "training-data"
+    ],
+    "descriptionEn": "Training data teaches a model, while test data checks it on separate examples.",
+    "descriptionZh": "训练数据用于教模型，测试数据则用独立例子检查模型。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "test-data",
+      "unseen-data"
+    ],
+    "descriptionEn": "Useful test data is unseen during training so it can measure generalization.",
+    "descriptionZh": "有效的测试数据在训练时未被模型见过，才能检验推广能力。",
+    "sources": [
+      "AIQ-MM-GAME",
+      "AIQ-DD-GAME"
+    ]
+  },
+  {
+    "terms": [
+      "uv-rating",
+      "very-high-uv"
+    ],
+    "descriptionEn": "Very high UV is the strongest UV rating category used in the Quest.",
+    "descriptionZh": "极高紫外线是关卡使用的最高紫外线强度等级。",
+    "sources": [
+      "AIQ-DD-GAME"
+    ]
+  }
+]

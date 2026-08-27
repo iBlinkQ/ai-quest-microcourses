@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "migratedOn": "2026-08-27",
+  "source": {
+    "repositoryPath": "/Users/blinkq/ai-quest-dictionary",
+    "repositoryUrl": "https://github.com/iBlinkQ/ai-quest-dictionary.git",
+    "ref": "7e4a18a781ca9194339540bb25a1b743f72a9694",
+    "inputs": [
+      "data/active-terms.yaml",
+      "data/relations.yaml",
+      "dictionary/<active-id>.md",
+      "research/sources.md"
+    ]
+  },
+  "selection": "frontend-active-subset",
+  "counts": {
+    "terms": 212,
+    "relations": 172,
+    "marketOnly": 89,
+    "duskyOnly": 92,
+    "shared": 31,
+    "sourceIds": 8
+  },
+  "sourceIds": [
+    "AIQ-ABOUT",
+    "AIQ-DD-GAME",
+    "AIQ-MM-DATA",
+    "AIQ-MM-GAME",
+    "GOOGLE-DR-2016",
+    "GOOGLE-DR-REALWORLD",
+    "GOOGLE-FLOOD-BLOG",
+    "GOOGLE-FLOOD-PAPER"
+  ],
+  "transformations": [
+    "Kept only IDs in data/active-terms.yaml.",
+    "Kept only relations whose two endpoints are active terms.",
+    "Converted Markdown and YAML content into standalone JSON.",
+    "Removed image and imageFocus fields; no image assets were migrated."
+  ],
+  "excluded": [
+    "91 non-active production terms and their non-public relations",
+    "all image metadata, image files, image-review assets and uncommitted source changes",
+    "the source repository Cairn, application code, dependencies, build configuration and Git history"
+  ],
+  "sourceLicenseStatus": "No LICENSE file exists at the source ref; preserve provenance and decide publication terms separately."
+}

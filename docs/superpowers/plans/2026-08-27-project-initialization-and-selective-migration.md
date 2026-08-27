@@ -133,8 +133,8 @@ Run: `git status --short --ignored && git diff --check`
 
 Expected: `cairn/` 显示为 ignored；没有空白错误；旧仓库状态未变化。
 
-- [ ] **Step 3: 提交并推送全新历史**
+- [x] **Step 3: 提交并推送全新历史**
 
 Run: `git add . && git commit -m "Initialize AI Quest microcourses" && git push -u origin main`
 
-Expected: 远端 `main` 指向本地唯一初始提交，提交内容不含 `cairn/`、旧 Git 历史、星图代码或图片。
+Expected: 远端 `main` 与本地全新历史一致，提交内容不含 `cairn/`、旧 Git 历史、星图代码或图片。
